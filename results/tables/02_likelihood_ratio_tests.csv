@@ -1,0 +1,8 @@
+factor,df,deviance_increase,p_value,p_adjusted_bh
+Year (spline),6,258.8,5.411e-53,3.788e-52
+Marine realm,10,226.8,4.083e-43,1.429e-42
+Activity,8,135.5,2.031e-25,4.739e-25
+Age,6,27.09,0.0001395,0.0002441
+Season,3,17.81,0.000481,0.0006733
+Sex,2,6.809,0.03322,0.03876
+Time of day,5,5.088,0.4052,0.4052

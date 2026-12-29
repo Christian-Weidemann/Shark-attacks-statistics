@@ -1,0 +1,31 @@
+group,effect,odds_ratio,tuned_low,tuned_high,fixed_penalty_low,fixed_penalty_high,by_incident_low,by_incident_high
+Activity (vs swimming),Surfing,0.3163,0.2568,0.4188,0.2488,0.3959,0.2446,0.3963
+Activity (vs swimming),Wading,0.4546,0.3571,0.6102,0.3333,0.595,0.3342,0.6042
+Activity (vs swimming),Diving,0.6187,0.4921,0.8011,0.4747,0.7865,0.4724,0.7943
+Activity (vs swimming),Fishing,0.6778,0.52,0.8747,0.5151,0.8895,0.5128,0.8797
+Activity (vs swimming),Spearfishing,0.4527,0.3525,0.6192,0.3323,0.5956,0.3395,0.5938
+Activity (vs swimming),Other (e.g. fell overboard),1.318,0.9576,1.621,1.031,1.717,1.017,1.724
+Activity (vs swimming),Not recorded,0.6288,0.4778,0.8271,0.4618,0.8374,0.4697,0.8344
+Marine realm (vs Temperate N Atlantic),Temperate Australasia,2.684,2.018,3.288,2.123,3.416,2.105,3.481
+Marine realm (vs Temperate N Atlantic),Central Indo-Pacific,3.482,2.551,4.294,2.776,4.547,2.741,4.565
+Marine realm (vs Temperate N Atlantic),Temperate Southern Africa,2.6,1.93,3.308,1.948,3.494,1.962,3.464
+Marine realm (vs Temperate N Atlantic),Tropical Atlantic,4.232,2.994,5.205,3.246,5.596,3.28,5.648
+Marine realm (vs Temperate N Atlantic),Eastern Indo-Pacific,1.81,1.363,2.353,1.318,2.451,1.293,2.441
+Marine realm (vs Temperate N Atlantic),Western Indo-Pacific,6.049,3.798,7.646,4.517,8.385,4.52,8.444
+Marine realm (vs Temperate N Atlantic),Temperate N Pacific,2.243,1.644,3.024,1.631,3.158,1.561,3.096
+Marine realm (vs Temperate N Atlantic),Tropical Eastern Pacific,5.401,2.748,7.705,3.293,8.551,3.417,8.589
+Marine realm (vs Temperate N Atlantic),Temperate South America,2.664,1.857,3.724,1.744,4.217,1.736,4.167
+Age (vs 18–24),0–9,0.7242,0.5546,1.025,0.4902,1.036,0.497,1.039
+Age (vs 18–24),10–17,0.7613,0.5972,0.9857,0.5821,0.9871,0.5715,1
+Age (vs 18–24),25–34,0.9457,0.7451,1.251,0.7178,1.238,0.7106,1.257
+Age (vs 18–24),35–49,0.9209,0.6998,1.22,0.6647,1.231,0.6646,1.245
+Age (vs 18–24),50+,1.395,0.9938,1.857,1.005,1.921,1.008,1.955
+Age (vs 18–24),Not recorded,0.6683,0.5271,0.8595,0.5221,0.8403,0.5201,0.8558
+Time of day (vs morning),Midday,0.9627,0.709,1.27,0.6969,1.304,0.6959,1.298
+Time of day (vs morning),Afternoon,0.9743,0.7643,1.243,0.7602,1.261,0.7699,1.256
+Time of day (vs morning),Evening,0.7482,0.5665,1.014,0.5528,1.011,0.5487,1.005
+Time of day (vs morning),Night,0.8412,0.5792,1.246,0.5258,1.29,0.5383,1.323
+Time of day (vs morning),Not recorded,0.8681,0.7035,1.107,0.6945,1.092,0.6908,1.091
+Other,Female (vs male),0.8483,0.675,1.077,0.659,1.078,0.6616,1.089
+Other,Winter (vs summer),1.7,1.342,2.165,1.329,2.179,1.342,2.193
+Other,Year 1950 (vs 2010),3.385,2.682,4.433,2.658,4.432,2.639,4.424

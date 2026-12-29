@@ -1,0 +1,16 @@
+effect,interval,odds_ratio,low,high,bca_z0,bca_a
+Surfing,Standard (± 1.96 SE),0.3163,0.2499,0.4003,0.06899,0.00421
+Surfing,Percentile,0.3163,0.2488,0.3959,0.06899,0.00421
+Surfing,BCa,0.3163,0.2523,0.4009,0.06899,0.00421
+Surfing,"Percentile, penalty re-tuned",0.3163,0.2568,0.4188,0.06899,0.00421
+Surfing,"Percentile, whole incidents",0.3163,0.2446,0.3963,0.06899,0.00421
+Female (vs male),Standard (± 1.96 SE),0.8483,0.6642,1.083,-0.03259,0.005799
+Female (vs male),Percentile,0.8483,0.659,1.078,-0.03259,0.005799
+Female (vs male),BCa,0.8483,0.6579,1.073,-0.03259,0.005799
+Female (vs male),"Percentile, penalty re-tuned",0.8483,0.675,1.077,-0.03259,0.005799
+Female (vs male),"Percentile, whole incidents",0.8483,0.6616,1.089,-0.03259,0.005799
+Tropical Eastern Pacific,Standard (± 1.96 SE),5.401,3.369,8.66,-0.006267,0.005331
+Tropical Eastern Pacific,Percentile,5.401,3.293,8.551,-0.006267,0.005331
+Tropical Eastern Pacific,BCa,5.401,3.299,8.554,-0.006267,0.005331
+Tropical Eastern Pacific,"Percentile, penalty re-tuned",5.401,2.748,7.705,-0.006267,0.005331
+Tropical Eastern Pacific,"Percentile, whole incidents",5.401,3.417,8.589,-0.006267,0.005331
