@@ -1,3 +1,5 @@
 .venv/
-data/source_data/GSAF5.xls
-data/processed/shark_clean.csv
+
+# Excluding data files due to privacy concerns
+data/source_data/*.xls
+data/processed/*.csv
