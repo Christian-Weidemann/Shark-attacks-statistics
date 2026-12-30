@@ -2,4 +2,3 @@
 
 # Excluding data files due to privacy concerns
 data/source_data/*.xls
-data/processed/*.csv
