@@ -1,5 +1,4 @@
 .venv/
 
 # Excluding data files due to them containing personal data
-data/source_data/
-data/processed/
+data/
