@@ -1,4 +1,5 @@
 .venv/
 
-# Excluding data files due to privacy concerns
-data/source_data/*.xls
+# Excluding data files due to them containing personal data
+data/source_data/
+data/processed/
