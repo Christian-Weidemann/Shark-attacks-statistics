@@ -1,28 +1,24 @@
 """Experiment 1. What does the data look like, and is missingness linked to fatality?"""
 
+from pathlib import Path
+
 import _setup  # noqa: F401
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-from src.analysis_data import load_analysis_data, load_raw
+from src.analysis_data import load_analysis_data
 from src.design import SPECIES
 from src.effects import ACTIVITY_NAMES
 from src.inference import wilson_interval
 from src.plotting import BLUE, GREY, LIGHT, ORANGE, WIDTH, save, save_table
 
-df = load_analysis_data(verbose=True)
+ROOT = Path(__file__).resolve().parent.parent
+df = load_analysis_data()
 
-# ---------- Row counts per filter ----------
-raw = load_raw()
-kind = raw["Type"].astype(str).str.strip().str.lower()
-flow = pd.DataFrame([
-    ("All rows in GSAF5.xls", len(raw)),
-    ("  of which unprovoked", int(kind.str.contains("unprovok").sum())),
-    ("Unprovoked, 1860 or later (analysed)", len(df)),
-    ("  of which fatal", int(df["y"].sum())),
-    ("  of which outcome recorded", int(df["outcome_recorded"].sum())),
-], columns=["step", "rows"])
+# ---------- Row counts per cleaning step ----------
+flow = pd.read_csv(ROOT / "data" / "processed" / "cleaning_log.csv")
+flow.loc[len(flow)] = ["  of which fatal", int(df["y"].sum())]
 print(flow.to_string(index=False))
 save_table(flow, "01_row_counts")
 

@@ -1,73 +1,74 @@
 factor,level,n,fatal,rate,low,high
-Decade,1860,51,30,0.5882,0.4517,0.7125
-Decade,1870,60,24,0.4,0.2857,0.5263
+Decade,1860,51,31,0.6078,0.4709,0.7297
+Decade,1870,55,23,0.4182,0.2974,0.5497
 Decade,1880,73,45,0.6164,0.5017,0.7195
-Decade,1890,113,62,0.5487,0.4568,0.6373
-Decade,1900,125,82,0.656,0.5692,0.7335
-Decade,1910,114,54,0.4737,0.3844,0.5647
-Decade,1920,159,69,0.434,0.3594,0.5117
-Decade,1930,176,76,0.4318,0.3609,0.5057
-Decade,1940,168,69,0.4107,0.3391,0.4863
-Decade,1950,324,123,0.3796,0.3285,0.4336
-Decade,1960,370,95,0.2568,0.2149,0.3036
-Decade,1970,255,58,0.2275,0.1803,0.2827
-Decade,1980,327,43,0.1315,0.09911,0.1724
-Decade,1990,496,86,0.1734,0.1426,0.2092
-Decade,2000,791,86,0.1087,0.08889,0.1323
-Decade,2010,984,86,0.0874,0.07132,0.1067
-Decade,2020,452,67,0.1482,0.1184,0.1839
-Activity,Surfing,1548,122,0.07881,0.06641,0.0933
-Activity,Wading,382,51,0.1335,0.103,0.1713
-Activity,Diving,528,148,0.2803,0.2437,0.3201
-Activity,Fishing,419,128,0.3055,0.2633,0.3512
-Activity,Spearfishing,392,66,0.1684,0.1346,0.2086
-Activity,Other (e.g. fell overboard),291,143,0.4914,0.4345,0.5486
-Activity,Not recorded,334,88,0.2635,0.2191,0.3132
-Activity,Swimming,1456,496,0.3407,0.3168,0.3654
-Marine realm,Temperate Australasia,811,199,0.2454,0.217,0.2761
-Marine realm,Eastern Indo-Pacific,340,52,0.1529,0.1186,0.1951
-Marine realm,Temperate Northern Atlantic,1570,139,0.08854,0.07547,0.1036
-Marine realm,Tropical Atlantic,404,142,0.3515,0.3065,0.3992
-Marine realm,Central Indo-Pacific,754,274,0.3634,0.3298,0.3983
-Marine realm,Temperate Northern Pacific,297,46,0.1549,0.1182,0.2004
-Marine realm,Temperate Southern Africa,412,101,0.2451,0.2061,0.2889
-Marine realm,Western Indo-Pacific,304,141,0.4638,0.4086,0.52
-Marine realm,Tropical Eastern Pacific,67,32,0.4776,0.3625,0.5951
-Marine realm,Temperate South America,26,7,0.2692,0.137,0.4608
-Marine realm,Not recorded,53,22,0.4151,0.2926,0.5491
-Season (local),spring,937,192,0.2049,0.1803,0.2319
-Season (local),autumn,1210,229,0.1893,0.1682,0.2123
-Season (local),summer,1910,403,0.211,0.1933,0.2299
-Season (local),winter,579,168,0.2902,0.2547,0.3284
-Season (local),Not recorded,402,163,0.4055,0.3586,0.4541
-Age,25-34,679,137,0.2018,0.1733,0.2336
-Age,50+,334,73,0.2186,0.1776,0.2659
-Age,35-49,576,102,0.1771,0.1481,0.2104
-Age,Not recorded,1728,516,0.2986,0.2775,0.3206
-Age,10-17,812,138,0.17,0.1457,0.1973
-Age,0-9,125,16,0.128,0.08035,0.1978
-Age,18-24,784,173,0.2207,0.193,0.251
-Time of day,morning,955,164,0.1717,0.1491,0.197
-Time of day,evening,458,66,0.1441,0.1149,0.1792
-Time of day,Not recorded,2168,659,0.304,0.285,0.3237
-Time of day,afternoon,962,174,0.1809,0.1578,0.2065
-Time of day,midday,434,74,0.1705,0.1381,0.2087
-Time of day,night,61,18,0.2951,0.1956,0.4189
-Sex,M,4200,998,0.2376,0.225,0.2507
-Sex,F,677,109,0.161,0.1352,0.1906
-Sex,Not recorded,161,48,0.2981,0.2329,0.3728
-Species (20+ attacks),Blacktip,107,1,0.009346,0.001652,0.05105
+Decade,1890,105,62,0.5905,0.4948,0.6797
+Decade,1900,111,70,0.6306,0.5379,0.7146
+Decade,1910,103,49,0.4757,0.3819,0.5713
+Decade,1920,152,66,0.4342,0.358,0.5137
+Decade,1930,170,75,0.4412,0.3687,0.5163
+Decade,1940,167,69,0.4132,0.3413,0.489
+Decade,1950,308,118,0.3831,0.3306,0.4385
+Decade,1960,352,90,0.2557,0.2129,0.3037
+Decade,1970,250,56,0.224,0.1767,0.2796
+Decade,1980,314,42,0.1338,0.1005,0.1759
+Decade,1990,480,85,0.1771,0.1455,0.2138
+Decade,2000,786,84,0.1069,0.08715,0.1304
+Decade,2010,969,85,0.08772,0.0715,0.1072
+Decade,2020,443,67,0.1512,0.1209,0.1876
+Activity,Surfing,1483,109,0.0735,0.06129,0.08791
+Activity,Wading,382,50,0.1309,0.1007,0.1684
+Activity,Diving,484,125,0.2583,0.2213,0.2991
+Activity,Fishing,370,112,0.3027,0.2581,0.3513
+Activity,Spearfishing,387,67,0.1731,0.1387,0.214
+Activity,Other (e.g. fell overboard),296,145,0.4899,0.4334,0.5466
+Activity,Not recorded,291,81,0.2784,0.23,0.3325
+Activity,Swimming,1451,492,0.3391,0.3152,0.3638
+Marine realm,Temperate Australasia,781,190,0.2433,0.2145,0.2746
+Marine realm,Temperate Northern Atlantic,1533,134,0.08741,0.07428,0.1026
+Marine realm,Central Indo-Pacific,729,269,0.369,0.3347,0.4046
+Marine realm,Tropical Atlantic,398,143,0.3593,0.3137,0.4076
+Marine realm,Temperate Southern Africa,402,95,0.2363,0.1974,0.2802
+Marine realm,Eastern Indo-Pacific,330,53,0.1606,0.1249,0.2041
+Marine realm,Western Indo-Pacific,288,133,0.4618,0.4051,0.5195
+Marine realm,Not recorded,60,26,0.4333,0.3157,0.559
+Marine realm,Temperate Northern Pacific,293,45,0.1536,0.1168,0.1993
+Marine realm,Temperate South America,22,6,0.2727,0.1315,0.4815
+Marine realm,Tropical Eastern Pacific,53,23,0.434,0.3095,0.5673
+Season (local),autumn,1207,232,0.1922,0.171,0.2154
+Season (local),summer,1891,400,0.2115,0.1937,0.2305
+Season (local),winter,567,166,0.2928,0.2568,0.3315
+Season (local),Not recorded,298,128,0.4295,0.3746,0.4863
+Season (local),spring,926,191,0.2063,0.1814,0.2335
+Age,Not recorded,1637,482,0.2944,0.2729,0.317
+Age,25-34,662,135,0.2039,0.175,0.2363
+Age,10-17,806,138,0.1712,0.1468,0.1988
+Age,35-49,555,102,0.1838,0.1538,0.2181
+Age,18-24,775,171,0.2206,0.1929,0.2512
+Age,50+,332,73,0.2199,0.1787,0.2675
+Age,0-9,122,16,0.1311,0.08236,0.2025
+Time of day,Not recorded,2044,621,0.3038,0.2843,0.3241
+Time of day,evening,451,66,0.1463,0.1167,0.1819
+Time of day,morning,945,164,0.1735,0.1507,0.199
+Time of day,afternoon,961,174,0.1811,0.158,0.2067
+Time of day,night,59,18,0.3051,0.2025,0.4315
+Time of day,midday,429,74,0.1725,0.1397,0.2111
+Sex,M,4096,967,0.2361,0.2233,0.2493
+Sex,F,656,105,0.1601,0.134,0.1901
+Sex,Not recorded,137,45,0.3285,0.2554,0.4109
+Species (20+ attacks),Blacktip,103,0,0,0,0.03595
 Species (20+ attacks),Blue,25,7,0.28,0.1428,0.4758
-Species (20+ attacks),Broadnose sevengill,21,0,0,0,0.1546
-Species (20+ attacks),Bronze whaler,74,9,0.1216,0.06532,0.2153
-Species (20+ attacks),Bull,256,54,0.2109,0.1654,0.265
-Species (20+ attacks),Lemon,31,1,0.03226,0.005717,0.1619
-Species (20+ attacks),Nurse,49,1,0.02041,0.003612,0.1069
-Species (20+ attacks),Oceanic whitetip,25,6,0.24,0.115,0.4343
-Species (20+ attacks),Sand tiger,50,0,0,0,0.07135
-Species (20+ attacks),Shortfin mako,26,2,0.07692,0.02136,0.2414
-Species (20+ attacks),Spinner,53,0,0,0,0.06758
-Species (20+ attacks),Tiger,266,76,0.2857,0.2348,0.3428
-Species (20+ attacks),White,549,165,0.3005,0.2637,0.3402
-Species (20+ attacks),Wobbegong,38,0,0,-6.939e-18,0.09181
-Species (20+ attacks),Not recorded,3460,841,0.2431,0.2291,0.2576
+Species (20+ attacks),Broadnose sevengill,20,0,0,0,0.1611
+Species (20+ attacks),Bronze whaler,68,6,0.08824,0.04107,0.1794
+Species (20+ attacks),Bull,257,54,0.2101,0.1648,0.264
+Species (20+ attacks),Hammerhead,31,2,0.06452,0.01787,0.2072
+Species (20+ attacks),Lemon,30,1,0.03333,0.005909,0.1667
+Species (20+ attacks),Nurse,27,0,0,-6.939e-18,0.1246
+Species (20+ attacks),Oceanic whitetip,24,6,0.25,0.12,0.449
+Species (20+ attacks),Sand tiger,71,0,0,-3.469e-18,0.05133
+Species (20+ attacks),Shortfin mako,25,2,0.08,0.02222,0.2497
+Species (20+ attacks),Spinner,54,0,0,0,0.06641
+Species (20+ attacks),Tiger,262,75,0.2863,0.2349,0.3438
+Species (20+ attacks),White,534,161,0.3015,0.2641,0.3417
+Species (20+ attacks),Wobbegong,43,0,0,0,0.08201
+Species (20+ attacks),Not recorded,3282,812,0.2474,0.2329,0.2625

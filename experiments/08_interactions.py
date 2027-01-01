@@ -43,14 +43,14 @@ def ridge(df, y, fold, k, interactions):
     train = fold != k
     lambdas = np.logspace(2.5, 0, 8) if interactions else np.logspace(2, 0, 9)
     m = PenalisedLogistic(SharkDesign(interactions=interactions), lambdas=lambdas)
-    m.fit(df[train].reset_index(drop=True), y[train], ids=df["incident"].to_numpy()[train])
+    m.fit(df[train].reset_index(drop=True), y[train], ids=df["event_group"].to_numpy()[train])
     return m.logit(df[~train])
 
 
 def main():
     df = load_analysis_data()
     y = df["y"].to_numpy(float)
-    fold = make_folds(y, K, SEED, df["incident"].to_numpy())
+    fold = make_folds(y, K, SEED, df["event_group"].to_numpy())
 
     pairs = [(a, b) for i, a in enumerate(FACTORS) for b in FACTORS[:i]]
     rules = {"no_interactions": "Trees, no interactions", "pairwise": "Trees, pairs only", None: "Trees, unrestricted"}

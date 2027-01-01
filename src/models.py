@@ -13,8 +13,8 @@ LAMBDAS = np.logspace(3, -2, 26)      # strongest penalty first, so each fit sta
 def make_folds(y, k, seed, ids=None):
     """Fold number per row, balanced on the outcome.
 
-    Rows with the same id always share a fold. The id is the incident, so victims of one
-    incident, and copies of one attack in a bootstrap sample, never sit on both sides.
+    Rows with the same id always share a fold. The id is the event group (country and month), so
+    victims of one incident, and copies of one attack in a bootstrap sample, never sit on both sides.
     """
     y = np.asarray(y)
     ids = np.arange(len(y)) if ids is None else np.asarray(ids)

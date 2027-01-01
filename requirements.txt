@@ -6,9 +6,9 @@ matplotlib>=3.8
 joblib>=1.3
 threadpoolctl>=3.1
 python-calamine>=0.2
+ruptures>=1.1
 # only for the tests
 statsmodels>=0.14
 pytest>=8
 # only for the notebooks
-ruptures
 seaborn

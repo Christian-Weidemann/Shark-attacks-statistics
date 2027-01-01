@@ -1,22 +1,22 @@
 factor_1,factor_2,deviance_gain
-Marine realm,Year,126
-Activity,Marine realm,101.4
-Age,Marine realm,86.59
-Marine realm,Time of day,70.03
-Activity,Year,69.59
-Activity,Age,63.51
-Marine realm,Season,39.83
-Age,Year,33.89
-Sex,Marine realm,33.89
-Activity,Sex,21.46
-Activity,Time of day,20.71
-Activity,Season,12.32
-Age,Season,7.18
-Age,Time of day,5.643
-Time of day,Year,5.604
-Sex,Year,3.756
-Age,Sex,3.058
-Sex,Season,2.933
-Sex,Time of day,0
-Season,Year,-0.6566
-Time of day,Season,-2.801
+Marine realm,Year,134.5
+Age,Marine realm,88.53
+Activity,Marine realm,86.7
+Activity,Year,53.04
+Marine realm,Time of day,51.32
+Age,Year,47.99
+Activity,Age,43.52
+Marine realm,Season,37.49
+Sex,Marine realm,29.38
+Activity,Sex,27.61
+Activity,Time of day,21.66
+Sex,Season,13.1
+Season,Year,12.84
+Age,Season,11.88
+Activity,Season,9.509
+Sex,Year,9.351
+Age,Time of day,9.126
+Time of day,Year,8.172
+Time of day,Season,7.22
+Age,Sex,6.492
+Sex,Time of day,0.5928

@@ -1,6 +1,6 @@
 model,deviance_per_attack,auc
-"Ridge, additive",0.8672,0.7999
-"Trees, no interactions",0.872,0.7968
-"Trees, pairs only",0.8415,0.8098
-"Trees, unrestricted",0.8286,0.8168
-"Ridge, all pairs",0.8318,0.8158
+"Ridge, additive",0.8645,0.8013
+"Trees, no interactions",0.8745,0.7947
+"Trees, pairs only",0.8406,0.8103
+"Trees, unrestricted",0.823,0.8191
+"Ridge, all pairs",0.8267,0.8192

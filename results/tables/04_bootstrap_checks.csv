@@ -1,9 +1,9 @@
 check,value
 Resamples,2000
-Share with the weakest penalty in the grid,0.0005
+Share with the weakest penalty in the grid,0
 Share with the strongest penalty in the grid,0
 Median chosen penalty,10
-Median change of an interval end between two halves (share of interval width),0.01719
-Largest such change,0.09883
-"Median width, penalty re-tuned / fixed",0.9627
-"Median width, whole incidents / single attacks",1.01
+Median change of an interval end between two halves (share of interval width),0.01807
+Largest such change,0.088
+"Median width, penalty re-tuned / fixed",0.9952
+"Median width, whole country-months / single attacks",1.041

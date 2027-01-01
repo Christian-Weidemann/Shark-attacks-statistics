@@ -31,7 +31,7 @@ def summarise(model):
 def one_tuned(df, y, seed):
     rows = bootstrap_rows(len(y), [SEED, seed])
     m = PenalisedLogistic(SharkDesign(), lambdas=GRID, seed=seed)
-    m.fit(df.iloc[rows].reset_index(drop=True), y[rows], ids=df["incident"].to_numpy()[rows])
+    m.fit(df.iloc[rows].reset_index(drop=True), y[rows], ids=df["event_group"].to_numpy()[rows])
     return np.r_[summarise(m), m.lam_]
 
 
@@ -53,21 +53,21 @@ def leave_out(df, y, lam, chunk):
 def main():
     df = load_analysis_data()
     y = df["y"].to_numpy(float)
-    fit = PenalisedLogistic(SharkDesign(), folds=10, seed=SEED).fit(df, y, ids=df["incident"].to_numpy())
+    fit = PenalisedLogistic(SharkDesign(), folds=10, seed=SEED).fit(df, y, ids=df["event_group"].to_numpy())
     est, k = summarise(fit), len(EFFECT_LABELS)
     print(f"Full data: lambda = {fit.lam_:.3g}")
 
     tuned = np.array(run_parallel(one_tuned, [(df, y, s) for s in range(B)]))
     lams, tuned = tuned[:, -1], tuned[:, :-1]
     fixed = np.array(run_parallel(one_fixed, [(df, y, fit.lam_, s, None) for s in range(B)]))
-    by_incident = np.array(run_parallel(one_fixed, [(df, y, fit.lam_, s, df["incident"].to_numpy()) for s in range(B)]))
+    by_group = np.array(run_parallel(one_fixed, [(df, y, fit.lam_, s, df["event_group"].to_numpy()) for s in range(B)]))
     rows = np.arange(len(y))[:: 40 if QUICK else 1]
     jack = np.concatenate(run_parallel(leave_out, [(df, y, fit.lam_, c) for c in np.array_split(rows, 16)]))
 
     # ---------- Odds ratios ----------
     t = pd.DataFrame(EFFECT_LABELS, columns=["group", "effect"])
     t["odds_ratio"] = np.exp(est[:k])
-    for name, draws in {"tuned": tuned, "fixed_penalty": fixed, "by_incident": by_incident}.items():
+    for name, draws in {"tuned": tuned, "fixed_penalty": fixed, "by_group": by_group}.items():
         t[f"{name}_low"], t[f"{name}_high"] = np.exp(percentile_interval(draws[:, :k]))
     save_table(t, "04_bootstrap_odds_ratios")
 
@@ -121,7 +121,7 @@ def main():
         for kind, l, h in [("Standard (± 1.96 SE)", est[j] - 1.96 * sd, est[j] + 1.96 * sd),
                            ("Percentile", *percentile_interval(fixed[:, j])), ("BCa", blo, bhi),
                            ("Percentile, penalty re-tuned", *percentile_interval(tuned[:, j])),
-                           ("Percentile, whole incidents", *percentile_interval(by_incident[:, j]))]:
+                           ("Percentile, whole country-months", *percentile_interval(by_group[:, j]))]:
             rows.append((name, kind, np.exp(est[j]), np.exp(l), np.exp(h), z0, a))
     kinds = pd.DataFrame(rows, columns=["effect", "interval", "odds_ratio", "low", "high", "bca_z0", "bca_a"])
     print(kinds.round(3).to_string(index=False))
@@ -153,8 +153,8 @@ def main():
         ("Median change of an interval end between two halves (share of interval width)", np.median(np.abs(half[0] - half[1]) / width)),
         ("Largest such change", np.max(np.abs(half[0] - half[1]) / width)),
         ("Median width, penalty re-tuned / fixed", np.median(width / np.diff(percentile_interval(fixed[:, :k]), axis=0)[0])),
-        ("Median width, whole incidents / single attacks",
-         np.median(np.diff(percentile_interval(by_incident[:, :k]), axis=0)[0] / np.diff(percentile_interval(fixed[:, :k]), axis=0)[0])),
+        ("Median width, whole country-months / single attacks",
+         np.median(np.diff(percentile_interval(by_group[:, :k]), axis=0)[0] / np.diff(percentile_interval(fixed[:, :k]), axis=0)[0])),
     ], columns=["check", "value"])
     print(checks.to_string(index=False))
     save_table(checks, "04_bootstrap_checks")

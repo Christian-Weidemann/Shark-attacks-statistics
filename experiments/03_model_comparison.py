@@ -1,7 +1,8 @@
 """Experiment 3. Does shrinkage help, is ridge the right penalty, and is a linear model enough?
 
 Nested cross-validation: 10 outer folds give the reported error, 5 inner folds pick the penalty.
-Victims of one incident always share a fold, or a flexible model could recognise them.
+Attacks in the same country and month always share a fold, so victims of one incident are never
+split. Otherwise a flexible model could recognise them.
 """
 
 import _setup  # noqa: F401
@@ -77,13 +78,13 @@ MODELS = {
 
 def outer_fold(df, y, fold, k, name):
     train = fold != k
-    return name, k, MODELS[name]().fit(df[train].reset_index(drop=True), y[train], ids=df["incident"].to_numpy()[train]).logit(df[~train])
+    return name, k, MODELS[name]().fit(df[train].reset_index(drop=True), y[train], ids=df["event_group"].to_numpy()[train]).logit(df[~train])
 
 
 def main():
     df = load_analysis_data()
     y = df["y"].to_numpy(float)
-    fold = make_folds(y, OUTER, SEED, df["incident"].to_numpy())
+    fold = make_folds(y, OUTER, SEED, df["event_group"].to_numpy())
     eta = {name: np.empty(len(y)) for name in MODELS}
     # the slow models first, so that the workers finish together
     names = sorted(MODELS, key=lambda n: not n.endswith(("trees", "lasso", "net", "interactions")))
@@ -123,7 +124,7 @@ def main():
     fig, axes = plt.subplots(2, 2, figsize=(WIDTH, 4.8), sharex=True)
     chosen = {}
     for col, (shark, title) in enumerate([(False, "Main model"), (True, "Full model (with shark variables)")]):
-        m = PenalisedLogistic(SharkDesign(shark=shark), folds=10, seed=SEED).fit(df, y, ids=df["incident"].to_numpy())
+        m = PenalisedLogistic(SharkDesign(shark=shark), folds=10, seed=SEED).fit(df, y, ids=df["event_group"].to_numpy())
         Z, beta, aic, path, dfs = m.design_.transform(df), None, [], [], []
         pf = m.penalty_factor(m.design_.columns_)
         for lam in LAMBDAS:

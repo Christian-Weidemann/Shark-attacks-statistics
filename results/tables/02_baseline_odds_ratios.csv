@@ -1,31 +1,31 @@
 group,effect,odds_ratio,low,high,p_value
-Activity (vs swimming),Surfing,0.2937,0.2268,0.3802,1.445e-20
-Activity (vs swimming),Wading,0.4272,0.299,0.6104,2.984e-06
-Activity (vs swimming),Diving,0.5808,0.4454,0.7574,6.018e-05
-Activity (vs swimming),Fishing,0.6483,0.4852,0.8663,0.003379
-Activity (vs swimming),Spearfishing,0.4211,0.3063,0.5791,1.031e-07
-Activity (vs swimming),Other (e.g. fell overboard),1.481,1.102,1.991,0.009221
-Activity (vs swimming),Not recorded,0.6326,0.4611,0.8679,0.00454
-Marine realm (vs Temperate N Atlantic),Temperate Australasia,2.852,2.193,3.707,5.014e-15
-Marine realm (vs Temperate N Atlantic),Central Indo-Pacific,3.745,2.89,4.853,1.803e-23
-Marine realm (vs Temperate N Atlantic),Temperate Southern Africa,2.726,1.985,3.745,5.947e-10
-Marine realm (vs Temperate N Atlantic),Tropical Atlantic,4.641,3.433,6.276,1.987e-23
-Marine realm (vs Temperate N Atlantic),Eastern Indo-Pacific,1.779,1.221,2.592,0.002679
-Marine realm (vs Temperate N Atlantic),Western Indo-Pacific,6.954,5.048,9.578,1.694e-32
-Marine realm (vs Temperate N Atlantic),Temperate N Pacific,2.222,1.494,3.304,8.063e-05
-Marine realm (vs Temperate N Atlantic),Tropical Eastern Pacific,8.002,4.498,14.24,1.495e-12
-Marine realm (vs Temperate N Atlantic),Temperate South America,2.541,0.9565,6.749,0.06136
-Age (vs 18–24),0–9,0.6387,0.34,1.2,0.1635
-Age (vs 18–24),10–17,0.7507,0.5641,0.9989,0.0491
-Age (vs 18–24),25–34,0.942,0.7068,1.256,0.6837
-Age (vs 18–24),35–49,0.9137,0.6671,1.251,0.5737
-Age (vs 18–24),50+,1.485,1.03,2.14,0.03412
-Age (vs 18–24),Not recorded,0.6511,0.5024,0.8439,0.001182
-Time of day (vs morning),Midday,0.9702,0.6904,1.363,0.8614
-Time of day (vs morning),Afternoon,0.973,0.7437,1.273,0.8415
-Time of day (vs morning),Evening,0.724,0.5105,1.027,0.07011
-Time of day (vs morning),Night,0.788,0.4027,1.542,0.4865
-Time of day (vs morning),Not recorded,0.8429,0.6583,1.079,0.1754
-Other,Female (vs male),0.8186,0.6335,1.058,0.1258
-Other,Winter (vs summer),1.692,1.318,2.172,3.695e-05
-Other,Year 1950 (vs 2010),3.306,2.555,4.278,9.227e-20
+Activity (vs swimming),Surfing,0.2916,0.2234,0.3806,1.187e-19
+Activity (vs swimming),Wading,0.4251,0.2967,0.6091,3.135e-06
+Activity (vs swimming),Diving,0.5324,0.4014,0.7062,1.216e-05
+Activity (vs swimming),Fishing,0.6987,0.5126,0.9523,0.02325
+Activity (vs swimming),Spearfishing,0.4329,0.3145,0.5958,2.786e-07
+Activity (vs swimming),Other (e.g. fell overboard),1.355,1.007,1.823,0.04487
+Activity (vs swimming),Not recorded,0.6827,0.4903,0.9506,0.02381
+Marine realm (vs Temperate N Atlantic),Temperate Australasia,2.794,2.137,3.653,5.997e-14
+Marine realm (vs Temperate N Atlantic),Central Indo-Pacific,3.82,2.934,4.974,2.387e-23
+Marine realm (vs Temperate N Atlantic),Temperate Southern Africa,2.709,1.958,3.748,1.745e-09
+Marine realm (vs Temperate N Atlantic),Tropical Atlantic,4.776,3.518,6.484,1.168e-23
+Marine realm (vs Temperate N Atlantic),Eastern Indo-Pacific,1.885,1.292,2.75,0.001002
+Marine realm (vs Temperate N Atlantic),Western Indo-Pacific,7.009,5.051,9.728,2.441e-31
+Marine realm (vs Temperate N Atlantic),Temperate N Pacific,2.261,1.514,3.376,6.659e-05
+Marine realm (vs Temperate N Atlantic),Tropical Eastern Pacific,7.438,3.865,14.31,1.873e-09
+Marine realm (vs Temperate N Atlantic),Temperate South America,3.015,1.04,8.74,0.04212
+Age (vs 18–24),0–9,0.6243,0.3302,1.18,0.147
+Age (vs 18–24),10–17,0.7574,0.5682,1.01,0.05804
+Age (vs 18–24),25–34,0.9594,0.718,1.282,0.7792
+Age (vs 18–24),35–49,0.9579,0.698,1.314,0.7898
+Age (vs 18–24),50+,1.475,1.021,2.131,0.03836
+Age (vs 18–24),Not recorded,0.6157,0.4739,0.7999,0.0002821
+Time of day (vs morning),Midday,0.977,0.6941,1.375,0.8937
+Time of day (vs morning),Afternoon,0.9592,0.7326,1.256,0.7622
+Time of day (vs morning),Evening,0.7478,0.5269,1.061,0.1036
+Time of day (vs morning),Night,0.8401,0.4255,1.659,0.6155
+Time of day (vs morning),Not recorded,0.8229,0.6415,1.056,0.1249
+Other,Female (vs male),0.8018,0.617,1.042,0.09844
+Other,Winter (vs summer),1.718,1.335,2.212,2.627e-05
+Other,Year 1950 (vs 2010),3.342,2.564,4.358,4.865e-19

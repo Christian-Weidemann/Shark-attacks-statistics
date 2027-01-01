@@ -20,7 +20,7 @@ def run_parallel(fn, tasks, jobs=-1):
 
 # ---------- Bootstrap ----------
 def bootstrap_rows(n, seed, clusters=None):
-    """Row numbers of one bootstrap sample. With ``clusters``, whole incidents are drawn."""
+    """Row numbers of one bootstrap sample. With ``clusters``, whole clusters are drawn."""
     rng = np.random.default_rng(seed)
     if clusters is None:
         return rng.integers(0, n, n)

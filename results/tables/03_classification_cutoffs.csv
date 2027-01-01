@@ -1,5 +1,5 @@
 model,rule,mean_cutoff,accuracy,precision,recall,f1
-Main: ridge,cut-off 0.5,0.5,0.789,0.5762,0.3013,0.3957
-Main: ridge,F1 cut-off from the other folds,0.2722,0.7449,0.461,0.6649,0.5445
-Full: ridge,cut-off 0.5,0.5,0.7969,0.5894,0.3766,0.4596
-Full: ridge,F1 cut-off from the other folds,0.2577,0.7453,0.4654,0.7446,0.5728
+Main: ridge,cut-off 0.5,0.5,0.7887,0.5698,0.3071,0.3991
+Main: ridge,F1 cut-off from the other folds,0.2329,0.7212,0.4339,0.7225,0.5422
+Full: ridge,cut-off 0.5,0.5,0.7975,0.5846,0.393,0.47
+Full: ridge,F1 cut-off from the other folds,0.2647,0.7546,0.4761,0.7386,0.5789

@@ -1,6 +1,8 @@
-step,rows
-All rows in GSAF5.xls,7058
-  of which unprovoked,5212
-"Unprovoked, 1860 or later (analysed)",5038
-  of which fatal,1155
-  of which outcome recorded,4972
+step,rows_left
+All records in GSAF5.xls,7058
+Unprovoked attacks,5212
+Animal not identified as a ray or dolphin,5206
+Year known to within 5 years,5106
+Year 1860 or later,4954
+Outcome recorded,4889
+  of which fatal,1117

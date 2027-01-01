@@ -23,29 +23,26 @@ SHOWN = ["Surfing", "Spearfishing", "Wading", "Tropical Atlantic", "Western Indo
 DATA = {"all": lambda d: d,
         "from 1900": lambda d: d[d["year"] >= 1900],
         "from 1950": lambda d: d[d["year"] >= 1950],
-        "recorded": lambda d: d[d["outcome_recorded"]],
-        "one per incident": lambda d: d.sample(frac=1, random_state=SEED).drop_duplicates("incident").sort_index(),
+        "one per group": lambda d: d.sample(frac=1, random_state=SEED).drop_duplicates("event_group").sort_index(),
         "species known": lambda d: d[d["species_missing"] == 0]}
 
-# name: (rows, corrected data, design options, model options)
+# name: (rows, design options, model options)
 VARIANTS = {
-    "Main analysis": ("all", True, {}, {}),
-    "With shark species and size": ("all", True, {"shark": True}, {}),
-    "Only attacks with known species": ("species known", True, {}, {}),
-    "Years from 1900": ("from 1900", True, {}, {}),
-    "Years from 1950": ("from 1950", True, {}, {}),
-    "Unrecorded outcomes dropped": ("recorded", True, {}, {}),
-    "One victim per incident": ("one per incident", True, {}, {}),
-    "Year as a straight line": ("all", True, {"year": "linear"}, {}),
-    "Year penalised too": ("all", True, {}, {"free_year": False}),
-    "0/1 columns standardised": ("all", True, {"scale_all": True}, {}),
-    "Activity labels not corrected": ("all", False, {}, {}),
+    "Main analysis": ("all", {}, {}),
+    "With shark species and size": ("all", {"shark": True}, {}),
+    "Only attacks with known species": ("species known", {}, {}),
+    "Years from 1900": ("from 1900", {}, {}),
+    "Years from 1950": ("from 1950", {}, {}),
+    "One attack per country and month": ("one per group", {}, {}),
+    "Year as a straight line": ("all", {"year": "linear"}, {}),
+    "Year penalised too": ("all", {}, {"free_year": False}),
+    "0/1 columns standardised": ("all", {"scale_all": True}, {}),
 }
 
 
 def point(df, design, options):
     y = df["y"].to_numpy(float)
-    m = PenalisedLogistic(SharkDesign(**design), folds=10, seed=SEED, **options).fit(df, y, ids=df["incident"].to_numpy())
+    m = PenalisedLogistic(SharkDesign(**design), folds=10, seed=SEED, **options).fit(df, y, ids=df["event_group"].to_numpy())
     return effect_table(m), m.lam_
 
 
@@ -59,12 +56,12 @@ def resamples(df, design, options, lam, seeds):
 
 
 def main():
-    source = {True: load_analysis_data(), False: load_analysis_data(corrected=False)}
-    data = {v: DATA[rows](source[c]).reset_index(drop=True) for v, (rows, c, _, _) in VARIANTS.items()}
-    fits = run_parallel(point, [(data[v], d, o) for v, (_, _, d, o) in VARIANTS.items()])
+    df = load_analysis_data()
+    data = {v: DATA[rows](df).reset_index(drop=True) for v, (rows, _, _) in VARIANTS.items()}
+    fits = run_parallel(point, [(data[v], d, o) for v, (_, d, o) in VARIANTS.items()])
     chunks = np.array_split(np.arange(B), 4)
     boot = run_parallel(resamples, [(data[v], d, o, fits[i][1], c)
-                                    for i, (v, (_, _, d, o)) in enumerate(VARIANTS.items()) for c in chunks])
+                                    for i, (v, (_, d, o)) in enumerate(VARIANTS.items()) for c in chunks])
     parts = []
     for i, v in enumerate(VARIANTS):
         draws = np.concatenate(boot[4 * i: 4 * i + 4])
