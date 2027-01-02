@@ -14,13 +14,13 @@ Figures go to `results/figures/` and tables to `results/tables/`. See [results/R
 |---|---|---|
 | `01_describe_data.py` | What does the data look like? | seconds |
 | `02_baseline_logistic.py` | Which factors go with a fatal outcome? | seconds |
-| `03_model_comparison.py` | Does shrinkage help, and is a linear model enough? | 7 min |
-| `04_bootstrap.py` | How certain are the estimates? | 6 min |
+| `03_model_comparison.py` | Does shrinkage help, and is a linear model enough? | 2 min |
+| `04_bootstrap.py` | How certain are the estimates? | 4 min |
 | `05_sensitivity.py` | Do the conclusions survive other choices? | 1 min |
 | `06_group_effects.py` | Which countries and species really differ, and does the testing rule matter? | 1 min |
 | `07_multivariate.py` | What types of attacks are there? | seconds |
-| `08_interactions.py` | Which factors work together? | 1–2 min |
-| `09_model_selection.py` | Which factors are worth including? AIC, BIC, MDL, approximated NML | 15 min |
+| `08_interactions.py` | Which factors work together? | 1 min |
+| `09_model_selection.py` | Which factors are worth including? AIC, BIC, MDL, approximated NML | 10 min |
 
 ## Our own algorithms (`src/`)
 

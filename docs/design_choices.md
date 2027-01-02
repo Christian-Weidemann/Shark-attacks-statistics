@@ -1,7 +1,5 @@
 # Research design choices
 
-> **Outdated numbers:** year was changed from a curve to a straight line on 1 January 2027, and the experiments have not been re-run since. Numbers from the models below still come from the old version.
-
 Each choice has its reason and, where possible, the check that tests it. Numbers come from `results/tables/`.
 
 ## Question and data
@@ -12,7 +10,7 @@ Each choice has its reason and, where possible, the check that tests it. Numbers
 | Unprovoked attacks only | Provoked attacks (e.g. handling a caught shark) follow another process. | Not tested. |
 | Years from 1860 | A change-point search (PELT) on the number of attacks per year finds the first shift around 1860. Older records are sparse. | Start in 1900 or 1950 (exp. 5) |
 | Attacks without a recorded outcome (65 rows) are dropped | We cannot know whether they were fatal. Counting them as "not fatal" would be a guess. | – |
-| Attacks in the same country and month stay together in cross-validation | One incident can have several victims, and a flexible model could recognise an incident it was trained on. We keep no date or location, so we cannot identify incidents. A country-month is a larger group that contains them: 3.379 groups, of which 2.596 hold one attack. | Resample whole groups (exp. 4): intervals about 4% wider. One attack per group (exp. 5): region and year effects somewhat smaller. |
+| Attacks in the same country and month stay together in cross-validation | One incident can have several victims, and a flexible model could recognise an incident it was trained on. We keep no date or location, so we cannot identify incidents. A country-month is a larger group that contains them: 3.379 groups, of which 2.596 hold one attack. | Resample whole groups (exp. 4): intervals about 3% wider. One attack per group (exp. 5): region and year effects somewhat smaller. |
 
 ## Cleaning
 
@@ -62,7 +60,7 @@ The clean file is still personal data, because 3.892 of the 4.889 rows have a un
 | BCa for three coefficients, λ held fixed | BCa needs a jackknife with 4.889 refits. The result is almost the same as the percentile interval. |
 | Empirical Bayes for countries and species | Small groups have unstable rates. The prior is estimated from the groups themselves. |
 | Benjamini-Hochberg at 10% as the main rule | Many groups are tested, and a few false alarms are acceptable in an exploratory step. |
-| Bonferroni and Holm next to it | They control the chance of even one false alarm. This shows what stricter rules cost: 12 countries instead of 15. |
+| Bonferroni and Holm next to it | They control the chance of even one false alarm. This shows what stricter rules cost: 12 countries instead of 18. |
 | Local false discovery rate from a two-group model, countries only | It gives a probability for each country instead of a yes/no. The model is fitted with EM: no difference is N(0, 1), and the other countries follow one normal distribution. Efron fits a smooth curve instead, but that needs hundreds of tests. With 24 species, the estimated share without a difference is 0, so the model is not used there. |
 | Each group tested twice: against the overall rate, and against the rate expected from its attack years | Countries with old records look more deadly than they are. |
 | Multiple correspondence analysis | Principal component analysis for categorical variables. Fatality is left out of the fit and placed on the map afterwards. |
@@ -77,7 +75,7 @@ The clean file is still personal data, because 3.892 of the 4.889 rows have a un
 | NML is **approximated** for the logistic models | Exact NML would add up the best fit over all 2^4.889 possible outcomes. The Fisher-information formula (Rissanen, 1996) replaces this by an integral, which we estimate by simulation. |
 | The NML approximation covers 19 of the 128 models | One model takes up to a few minutes. The 19 are: year, realm and activity, with any of the other four factors, and the three models that miss one of these. |
 
-**How good is the NML approximation?** For models with a single factor, NML is known exactly, and the approximation is at most 0,5 nats off. The simulated integral differs by up to about 3 nats between runs, and we average two runs. The chosen model leads by 3,6 nats, so NML supports it, but not by much. The approximation also assumes many attacks per coefficient, which is weakest for rare levels.
+**How good is the NML approximation?** For models with a single factor, NML is known exactly, and the approximation is at most 0,5 nats off. The simulated integral differs by up to about 2 nats between runs, and we average two runs. The chosen model leads by 3,7 nats, so NML supports it, but not by much. The approximation also assumes many attacks per coefficient, which is weakest for rare levels.
 
 **Why NML and BIC give different penalties.** BIC charges (log 4.889)/2 = 4,2 nats for every coefficient. NML charges less for coefficients that few attacks inform, such as Temperate South America.
 
@@ -94,7 +92,7 @@ The clean file is still personal data, because 3.892 of the 4.889 rows have a un
 
 - **Associations, not causes.** Medical care, distance to hospital and shark size are mostly unrecorded.
 - **Reporting bias.** Old or remote attacks were probably recorded more often if they were fatal. Part of the fall over time, and part of the differences between regions, may come from this.
-- **Region effects depend on record quality.** With only known-species attacks, the Tropical Atlantic odds ratio falls from 4,1 to 1,5, and the Western Indo-Pacific from 5,7 to 3,3.
+- **Region effects depend on record quality.** With only known-species attacks, the Tropical Atlantic odds ratio falls from 4,1 to 1,5, and the Western Indo-Pacific from 5,5 to 3,1.
 - **The linear year effect is a simplification.** With year alone, the line predicts too many deaths for the 1860s (73%, observed 61%) and too few for the 2020s (10%, observed 15%).
 - **Ridge estimates are pulled towards zero on purpose.** The bootstrap intervals show their variability, but do not remove this bias.
 - **The main model's odds ratios are averages.** Experiment 8 shows that several of them differ between regions and periods.

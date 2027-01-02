@@ -1,271 +1,241 @@
 variant,group,effect,n,lambda,odds_ratio,low,high
-Main analysis,Activity (vs swimming),Surfing,4889,10,0.3236,0.2547,0.4127
-Main analysis,Activity (vs swimming),Wading,4889,10,0.4716,0.3644,0.6143
-Main analysis,Activity (vs swimming),Diving,4889,10,0.5717,0.4346,0.7341
-Main analysis,Activity (vs swimming),Fishing,4889,10,0.7096,0.5514,0.8757
-Main analysis,Activity (vs swimming),Spearfishing,4889,10,0.4814,0.3576,0.6276
-Main analysis,Activity (vs swimming),Other (e.g. fell overboard),4889,10,1.193,0.9081,1.502
-Main analysis,Activity (vs swimming),Not recorded,4889,10,0.6841,0.4881,0.8846
-Main analysis,Marine realm (vs Temperate N Atlantic),Temperate Australasia,4889,10,2.555,2.005,3.188
-Main analysis,Marine realm (vs Temperate N Atlantic),Central Indo-Pacific,4889,10,3.417,2.671,4.345
-Main analysis,Marine realm (vs Temperate N Atlantic),Temperate Southern Africa,4889,10,2.516,1.952,3.312
-Main analysis,Marine realm (vs Temperate N Atlantic),Tropical Atlantic,4889,10,4.129,3.39,5.567
-Main analysis,Marine realm (vs Temperate N Atlantic),Eastern Indo-Pacific,4889,10,1.903,1.485,2.516
-Main analysis,Marine realm (vs Temperate N Atlantic),Western Indo-Pacific,4889,10,5.659,4.393,7.93
-Main analysis,Marine realm (vs Temperate N Atlantic),Temperate N Pacific,4889,10,2.23,1.718,3.013
-Main analysis,Marine realm (vs Temperate N Atlantic),Tropical Eastern Pacific,4889,10,4.248,2.568,6.636
-Main analysis,Marine realm (vs Temperate N Atlantic),Temperate South America,4889,10,2.751,2.007,3.861
-Main analysis,Age (vs 18–24),0–9,4889,10,0.7472,0.5473,1.023
-Main analysis,Age (vs 18–24),10–17,4889,10,0.7735,0.592,0.9842
-Main analysis,Age (vs 18–24),25–34,4889,10,0.9595,0.7423,1.26
-Main analysis,Age (vs 18–24),35–49,4889,10,0.9631,0.7194,1.265
-Main analysis,Age (vs 18–24),50+,4889,10,1.347,1.033,1.793
-Main analysis,Age (vs 18–24),Not recorded,4889,10,0.6512,0.5113,0.8304
-Main analysis,Time of day (vs morning),Midday,4889,10,0.9601,0.7485,1.236
-Main analysis,Time of day (vs morning),Afternoon,4889,10,0.9625,0.767,1.231
-Main analysis,Time of day (vs morning),Evening,4889,10,0.7787,0.5753,1.008
-Main analysis,Time of day (vs morning),Night,4889,10,0.8993,0.6526,1.291
-Main analysis,Time of day (vs morning),Not recorded,4889,10,0.8611,0.7138,1.073
-Main analysis,Other,Female (vs male),4889,10,0.8546,0.6841,1.069
-Main analysis,Other,Winter (vs summer),4889,10,1.736,1.387,2.222
-Main analysis,Other,Year 1950 (vs 2010),4889,10,3.416,2.769,4.478
-With shark species and size,Activity (vs swimming),Surfing,4889,1,0.2614,0.1935,0.3406
-With shark species and size,Activity (vs swimming),Wading,4889,1,0.4839,0.3439,0.6778
-With shark species and size,Activity (vs swimming),Diving,4889,1,0.47,0.343,0.6296
-With shark species and size,Activity (vs swimming),Fishing,4889,1,0.6493,0.461,0.8322
-With shark species and size,Activity (vs swimming),Spearfishing,4889,1,0.4644,0.3094,0.6564
-With shark species and size,Activity (vs swimming),Other (e.g. fell overboard),4889,1,1.29,0.9459,1.698
-With shark species and size,Activity (vs swimming),Not recorded,4889,1,0.6259,0.4113,0.8451
-With shark species and size,Marine realm (vs Temperate N Atlantic),Temperate Australasia,4889,1,2.48,1.898,3.204
-With shark species and size,Marine realm (vs Temperate N Atlantic),Central Indo-Pacific,4889,1,3.446,2.606,4.628
-With shark species and size,Marine realm (vs Temperate N Atlantic),Temperate Southern Africa,4889,1,2.231,1.68,3.139
-With shark species and size,Marine realm (vs Temperate N Atlantic),Tropical Atlantic,4889,1,5.022,3.884,7.069
-With shark species and size,Marine realm (vs Temperate N Atlantic),Eastern Indo-Pacific,4889,1,1.821,1.28,2.638
-With shark species and size,Marine realm (vs Temperate N Atlantic),Western Indo-Pacific,4889,1,6.749,4.965,10.27
-With shark species and size,Marine realm (vs Temperate N Atlantic),Temperate N Pacific,4889,1,0.9455,0.6021,1.439
-With shark species and size,Marine realm (vs Temperate N Atlantic),Tropical Eastern Pacific,4889,1,6.599,2.671,14.09
-With shark species and size,Marine realm (vs Temperate N Atlantic),Temperate South America,4889,1,2.087,0.8588,4.559
-With shark species and size,Age (vs 18–24),0–9,4889,1,0.7311,0.4209,1.199
-With shark species and size,Age (vs 18–24),10–17,4889,1,0.7579,0.5419,0.9965
-With shark species and size,Age (vs 18–24),25–34,4889,1,0.9076,0.6654,1.209
-With shark species and size,Age (vs 18–24),35–49,4889,1,0.996,0.7043,1.365
-With shark species and size,Age (vs 18–24),50+,4889,1,1.515,1.109,2.226
-With shark species and size,Age (vs 18–24),Not recorded,4889,1,0.6254,0.4734,0.8347
-With shark species and size,Time of day (vs morning),Midday,4889,1,0.9897,0.7228,1.335
-With shark species and size,Time of day (vs morning),Afternoon,4889,1,1.003,0.7718,1.34
-With shark species and size,Time of day (vs morning),Evening,4889,1,0.8264,0.5704,1.139
-With shark species and size,Time of day (vs morning),Night,4889,1,1.242,0.6571,2.366
-With shark species and size,Time of day (vs morning),Not recorded,4889,1,0.9276,0.7355,1.204
-With shark species and size,Other,Female (vs male),4889,1,0.8281,0.6391,1.089
-With shark species and size,Other,Winter (vs summer),4889,1,1.491,1.165,1.981
-With shark species and size,Other,Year 1950 (vs 2010),4889,1,3.381,2.632,4.596
-Only attacks with known species,Activity (vs swimming),Surfing,1607,6.31,0.3732,0.2662,0.4942
-Only attacks with known species,Activity (vs swimming),Wading,1607,6.31,0.3391,0.2178,0.4906
-Only attacks with known species,Activity (vs swimming),Diving,1607,6.31,0.6452,0.4268,0.9225
-Only attacks with known species,Activity (vs swimming),Fishing,1607,6.31,0.5473,0.3568,0.8262
-Only attacks with known species,Activity (vs swimming),Spearfishing,1607,6.31,0.4406,0.2622,0.655
-Only attacks with known species,Activity (vs swimming),Other (e.g. fell overboard),1607,6.31,0.818,0.5181,1.194
-Only attacks with known species,Activity (vs swimming),Not recorded,1607,6.31,0.742,0.4437,1.279
-Only attacks with known species,Marine realm (vs Temperate N Atlantic),Temperate Australasia,1607,6.31,2.463,1.781,3.511
-Only attacks with known species,Marine realm (vs Temperate N Atlantic),Central Indo-Pacific,1607,6.31,2.179,1.512,3.442
-Only attacks with known species,Marine realm (vs Temperate N Atlantic),Temperate Southern Africa,1607,6.31,1.862,1.307,2.803
-Only attacks with known species,Marine realm (vs Temperate N Atlantic),Tropical Atlantic,1607,6.31,1.534,1.09,2.415
-Only attacks with known species,Marine realm (vs Temperate N Atlantic),Eastern Indo-Pacific,1607,6.31,1.133,0.7415,1.808
-Only attacks with known species,Marine realm (vs Temperate N Atlantic),Western Indo-Pacific,1607,6.31,3.289,2.001,5.253
-Only attacks with known species,Marine realm (vs Temperate N Atlantic),Temperate N Pacific,1607,6.31,1.294,0.8398,2.14
-Only attacks with known species,Marine realm (vs Temperate N Atlantic),Tropical Eastern Pacific,1607,6.31,1.901,1.237,3.027
-Only attacks with known species,Marine realm (vs Temperate N Atlantic),Temperate South America,1607,6.31,1.965,1.228,3.372
-Only attacks with known species,Age (vs 18–24),0–9,1607,6.31,0.6,0.4178,0.8759
-Only attacks with known species,Age (vs 18–24),10–17,1607,6.31,0.7661,0.5314,1.179
-Only attacks with known species,Age (vs 18–24),25–34,1607,6.31,1.09,0.7442,1.622
-Only attacks with known species,Age (vs 18–24),35–49,1607,6.31,0.9348,0.6256,1.333
-Only attacks with known species,Age (vs 18–24),50+,1607,6.31,1.327,0.876,2.031
-Only attacks with known species,Age (vs 18–24),Not recorded,1607,6.31,0.5628,0.4014,0.8124
-Only attacks with known species,Time of day (vs morning),Midday,1607,6.31,1.065,0.6909,1.556
-Only attacks with known species,Time of day (vs morning),Afternoon,1607,6.31,1.161,0.8687,1.614
-Only attacks with known species,Time of day (vs morning),Evening,1607,6.31,0.7203,0.4901,1.062
-Only attacks with known species,Time of day (vs morning),Night,1607,6.31,0.8133,0.5816,1.189
-Only attacks with known species,Time of day (vs morning),Not recorded,1607,6.31,0.6701,0.4882,0.9288
-Only attacks with known species,Other,Female (vs male),1607,6.31,1.065,0.7379,1.533
-Only attacks with known species,Other,Winter (vs summer),1607,6.31,1.608,1.099,2.335
-Only attacks with known species,Other,Year 1950 (vs 2010),1607,6.31,3.332,2.178,5.92
-Years from 1900,Activity (vs swimming),Surfing,4605,10,0.321,0.2515,0.391
-Years from 1900,Activity (vs swimming),Wading,4605,10,0.479,0.3638,0.6366
-Years from 1900,Activity (vs swimming),Diving,4605,10,0.5574,0.4356,0.7312
-Years from 1900,Activity (vs swimming),Fishing,4605,10,0.6866,0.5193,0.8843
-Years from 1900,Activity (vs swimming),Spearfishing,4605,10,0.4664,0.3566,0.6038
-Years from 1900,Activity (vs swimming),Other (e.g. fell overboard),4605,10,0.9684,0.7194,1.273
-Years from 1900,Activity (vs swimming),Not recorded,4605,10,0.6847,0.5117,0.9014
-Years from 1900,Marine realm (vs Temperate N Atlantic),Temperate Australasia,4605,10,2.959,2.373,3.871
-Years from 1900,Marine realm (vs Temperate N Atlantic),Central Indo-Pacific,4605,10,4.046,3.207,5.106
-Years from 1900,Marine realm (vs Temperate N Atlantic),Temperate Southern Africa,4605,10,2.798,2.081,3.763
-Years from 1900,Marine realm (vs Temperate N Atlantic),Tropical Atlantic,4605,10,4.571,3.413,5.85
-Years from 1900,Marine realm (vs Temperate N Atlantic),Eastern Indo-Pacific,4605,10,2.118,1.612,2.871
-Years from 1900,Marine realm (vs Temperate N Atlantic),Western Indo-Pacific,4605,10,6.512,4.802,8.795
-Years from 1900,Marine realm (vs Temperate N Atlantic),Temperate N Pacific,4605,10,2.533,1.801,3.495
-Years from 1900,Marine realm (vs Temperate N Atlantic),Tropical Eastern Pacific,4605,10,4.749,3.125,6.99
-Years from 1900,Marine realm (vs Temperate N Atlantic),Temperate South America,4605,10,3.008,2.106,4.349
-Years from 1900,Age (vs 18–24),0–9,4605,10,0.7673,0.5603,1.072
-Years from 1900,Age (vs 18–24),10–17,4605,10,0.7937,0.6102,1.017
-Years from 1900,Age (vs 18–24),25–34,4605,10,0.9626,0.7356,1.257
-Years from 1900,Age (vs 18–24),35–49,4605,10,1.006,0.7655,1.334
-Years from 1900,Age (vs 18–24),50+,4605,10,1.371,0.9753,1.813
-Years from 1900,Age (vs 18–24),Not recorded,4605,10,0.647,0.4915,0.8287
-Years from 1900,Time of day (vs morning),Midday,4605,10,0.9027,0.6575,1.174
-Years from 1900,Time of day (vs morning),Afternoon,4605,10,0.9347,0.7481,1.19
-Years from 1900,Time of day (vs morning),Evening,4605,10,0.7334,0.543,0.9568
-Years from 1900,Time of day (vs morning),Night,4605,10,0.8727,0.6111,1.327
-Years from 1900,Time of day (vs morning),Not recorded,4605,10,0.834,0.6665,1.037
-Years from 1900,Other,Female (vs male),4605,10,0.9053,0.7239,1.166
-Years from 1900,Other,Winter (vs summer),4605,10,1.708,1.33,2.228
-Years from 1900,Other,Year 1950 (vs 2010),4605,10,3.437,2.671,4.625
-Years from 1950,Activity (vs swimming),Surfing,3902,6.31,0.3202,0.2429,0.4083
-Years from 1950,Activity (vs swimming),Wading,3902,6.31,0.3789,0.2578,0.5366
-Years from 1950,Activity (vs swimming),Diving,3902,6.31,0.7062,0.5092,0.9575
-Years from 1950,Activity (vs swimming),Fishing,3902,6.31,0.6363,0.4341,0.8533
-Years from 1950,Activity (vs swimming),Spearfishing,3902,6.31,0.4243,0.2949,0.5912
-Years from 1950,Activity (vs swimming),Other (e.g. fell overboard),3902,6.31,0.69,0.4817,1.007
-Years from 1950,Activity (vs swimming),Not recorded,3902,6.31,0.7466,0.5326,1.027
-Years from 1950,Marine realm (vs Temperate N Atlantic),Temperate Australasia,3902,6.31,4.082,2.978,5.686
-Years from 1950,Marine realm (vs Temperate N Atlantic),Central Indo-Pacific,3902,6.31,7.053,5.377,10.1
-Years from 1950,Marine realm (vs Temperate N Atlantic),Temperate Southern Africa,3902,6.31,4.167,2.942,6.021
-Years from 1950,Marine realm (vs Temperate N Atlantic),Tropical Atlantic,3902,6.31,5.715,4.019,8.404
-Years from 1950,Marine realm (vs Temperate N Atlantic),Eastern Indo-Pacific,3902,6.31,2.836,2.004,3.989
-Years from 1950,Marine realm (vs Temperate N Atlantic),Western Indo-Pacific,3902,6.31,10.04,7.243,14.82
-Years from 1950,Marine realm (vs Temperate N Atlantic),Temperate N Pacific,3902,6.31,3.434,2.294,4.834
-Years from 1950,Marine realm (vs Temperate N Atlantic),Tropical Eastern Pacific,3902,6.31,7.705,4.639,12.58
-Years from 1950,Marine realm (vs Temperate N Atlantic),Temperate South America,3902,6.31,3.917,2.598,5.936
-Years from 1950,Age (vs 18–24),0–9,3902,6.31,0.6589,0.4574,0.964
-Years from 1950,Age (vs 18–24),10–17,3902,6.31,0.7653,0.5715,1.033
-Years from 1950,Age (vs 18–24),25–34,3902,6.31,0.874,0.6416,1.201
-Years from 1950,Age (vs 18–24),35–49,3902,6.31,1.005,0.7384,1.39
-Years from 1950,Age (vs 18–24),50+,3902,6.31,1.305,0.9443,1.853
-Years from 1950,Age (vs 18–24),Not recorded,3902,6.31,0.646,0.4999,0.844
-Years from 1950,Time of day (vs morning),Midday,3902,6.31,0.9743,0.6849,1.336
-Years from 1950,Time of day (vs morning),Afternoon,3902,6.31,0.9498,0.7193,1.226
-Years from 1950,Time of day (vs morning),Evening,3902,6.31,0.7416,0.5267,1.03
-Years from 1950,Time of day (vs morning),Night,3902,6.31,0.9777,0.6041,1.533
-Years from 1950,Time of day (vs morning),Not recorded,3902,6.31,0.8651,0.6509,1.115
-Years from 1950,Other,Female (vs male),3902,6.31,0.8851,0.6534,1.136
-Years from 1950,Other,Winter (vs summer),3902,6.31,1.955,1.447,2.634
-Years from 1950,Other,Year 1950 (vs 2010),3902,6.31,4.828,2.793,9.069
-One attack per country and month,Activity (vs swimming),Surfing,3379,6.31,0.317,0.2442,0.4069
-One attack per country and month,Activity (vs swimming),Wading,3379,6.31,0.4759,0.3362,0.6509
-One attack per country and month,Activity (vs swimming),Diving,3379,6.31,0.5567,0.4015,0.7413
-One attack per country and month,Activity (vs swimming),Fishing,3379,6.31,0.7386,0.5543,0.9379
-One attack per country and month,Activity (vs swimming),Spearfishing,3379,6.31,0.4507,0.3316,0.6047
-One attack per country and month,Activity (vs swimming),Other (e.g. fell overboard),3379,6.31,1.275,0.9932,1.696
-One attack per country and month,Activity (vs swimming),Not recorded,3379,6.31,0.6582,0.4729,0.912
-One attack per country and month,Marine realm (vs Temperate N Atlantic),Temperate Australasia,3379,6.31,2.27,1.751,2.899
-One attack per country and month,Marine realm (vs Temperate N Atlantic),Central Indo-Pacific,3379,6.31,2.622,2.082,3.375
-One attack per country and month,Marine realm (vs Temperate N Atlantic),Temperate Southern Africa,3379,6.31,2.028,1.535,2.764
-One attack per country and month,Marine realm (vs Temperate N Atlantic),Tropical Atlantic,3379,6.31,3.434,2.661,4.538
-One attack per country and month,Marine realm (vs Temperate N Atlantic),Eastern Indo-Pacific,3379,6.31,1.523,1.095,2.13
-One attack per country and month,Marine realm (vs Temperate N Atlantic),Western Indo-Pacific,3379,6.31,5.019,3.822,7.109
-One attack per country and month,Marine realm (vs Temperate N Atlantic),Temperate N Pacific,3379,6.31,1.883,1.306,2.735
-One attack per country and month,Marine realm (vs Temperate N Atlantic),Tropical Eastern Pacific,3379,6.31,4.213,2.709,6.781
-One attack per country and month,Marine realm (vs Temperate N Atlantic),Temperate South America,3379,6.31,2.413,1.581,3.786
-One attack per country and month,Age (vs 18–24),0–9,3379,6.31,1.012,0.6813,1.499
-One attack per country and month,Age (vs 18–24),10–17,3379,6.31,0.8617,0.6293,1.135
-One attack per country and month,Age (vs 18–24),25–34,3379,6.31,0.9062,0.6644,1.227
-One attack per country and month,Age (vs 18–24),35–49,3379,6.31,0.9825,0.6988,1.354
-One attack per country and month,Age (vs 18–24),50+,3379,6.31,1.518,1.06,2.196
-One attack per country and month,Age (vs 18–24),Not recorded,3379,6.31,0.733,0.5604,0.9574
-One attack per country and month,Time of day (vs morning),Midday,3379,6.31,0.9734,0.6616,1.381
-One attack per country and month,Time of day (vs morning),Afternoon,3379,6.31,1.048,0.7707,1.414
-One attack per country and month,Time of day (vs morning),Evening,3379,6.31,0.8108,0.5726,1.17
-One attack per country and month,Time of day (vs morning),Night,3379,6.31,0.8481,0.5178,1.348
-One attack per country and month,Time of day (vs morning),Not recorded,3379,6.31,0.8517,0.6678,1.114
-One attack per country and month,Other,Female (vs male),3379,6.31,0.7833,0.583,1.038
-One attack per country and month,Other,Winter (vs summer),3379,6.31,1.633,1.306,2.091
-One attack per country and month,Other,Year 1950 (vs 2010),3379,6.31,2.752,2.106,3.654
-Year as a straight line,Activity (vs swimming),Surfing,4889,10,0.3112,0.2482,0.3947
-Year as a straight line,Activity (vs swimming),Wading,4889,10,0.4695,0.3611,0.6119
-Year as a straight line,Activity (vs swimming),Diving,4889,10,0.5838,0.4451,0.7549
-Year as a straight line,Activity (vs swimming),Fishing,4889,10,0.715,0.5512,0.8786
-Year as a straight line,Activity (vs swimming),Spearfishing,4889,10,0.4702,0.3448,0.6146
-Year as a straight line,Activity (vs swimming),Other (e.g. fell overboard),4889,10,1.179,0.9036,1.502
-Year as a straight line,Activity (vs swimming),Not recorded,4889,10,0.669,0.4821,0.8592
-Year as a straight line,Marine realm (vs Temperate N Atlantic),Temperate Australasia,4889,10,2.564,2.036,3.184
-Year as a straight line,Marine realm (vs Temperate N Atlantic),Central Indo-Pacific,4889,10,3.479,2.73,4.346
-Year as a straight line,Marine realm (vs Temperate N Atlantic),Temperate Southern Africa,4889,10,2.581,2.024,3.376
-Year as a straight line,Marine realm (vs Temperate N Atlantic),Tropical Atlantic,4889,10,4.127,3.372,5.553
-Year as a straight line,Marine realm (vs Temperate N Atlantic),Eastern Indo-Pacific,4889,10,1.894,1.472,2.493
-Year as a straight line,Marine realm (vs Temperate N Atlantic),Western Indo-Pacific,4889,10,5.507,4.26,7.677
-Year as a straight line,Marine realm (vs Temperate N Atlantic),Temperate N Pacific,4889,10,2.248,1.723,3.014
-Year as a straight line,Marine realm (vs Temperate N Atlantic),Tropical Eastern Pacific,4889,10,4.259,2.584,6.553
-Year as a straight line,Marine realm (vs Temperate N Atlantic),Temperate South America,4889,10,2.763,2,3.852
-Year as a straight line,Age (vs 18–24),0–9,4889,10,0.7391,0.5441,1.01
-Year as a straight line,Age (vs 18–24),10–17,4889,10,0.7783,0.5897,0.9864
-Year as a straight line,Age (vs 18–24),25–34,4889,10,0.9497,0.7425,1.258
-Year as a straight line,Age (vs 18–24),35–49,4889,10,0.936,0.7005,1.242
-Year as a straight line,Age (vs 18–24),50+,4889,10,1.3,0.997,1.732
-Year as a straight line,Age (vs 18–24),Not recorded,4889,10,0.6531,0.5254,0.8356
-Year as a straight line,Time of day (vs morning),Midday,4889,10,0.9701,0.7535,1.247
-Year as a straight line,Time of day (vs morning),Afternoon,4889,10,0.9758,0.781,1.249
-Year as a straight line,Time of day (vs morning),Evening,4889,10,0.7819,0.5867,1.008
-Year as a straight line,Time of day (vs morning),Night,4889,10,0.916,0.6709,1.322
-Year as a straight line,Time of day (vs morning),Not recorded,4889,10,0.8918,0.742,1.107
-Year as a straight line,Other,Female (vs male),4889,10,0.8487,0.6758,1.065
-Year as a straight line,Other,Winter (vs summer),4889,10,1.699,1.36,2.174
-Year as a straight line,Other,Year 1950 (vs 2010),4889,10,2.857,2.542,3.38
-Year penalised too,Activity (vs swimming),Surfing,4889,0.01,0.2918,0.2207,0.3853
-Year penalised too,Activity (vs swimming),Wading,4889,0.01,0.4237,0.3046,0.5843
-Year penalised too,Activity (vs swimming),Diving,4889,0.01,0.5332,0.3856,0.7106
-Year penalised too,Activity (vs swimming),Fishing,4889,0.01,0.6975,0.516,0.8805
-Year penalised too,Activity (vs swimming),Spearfishing,4889,0.01,0.4301,0.2881,0.5858
-Year penalised too,Activity (vs swimming),Other (e.g. fell overboard),4889,0.01,1.352,0.9987,1.78
-Year penalised too,Activity (vs swimming),Not recorded,4889,0.01,0.6783,0.448,0.9176
-Year penalised too,Marine realm (vs Temperate N Atlantic),Temperate Australasia,4889,0.01,2.784,2.119,3.606
-Year penalised too,Marine realm (vs Temperate N Atlantic),Central Indo-Pacific,4889,0.01,3.798,2.875,5.01
-Year penalised too,Marine realm (vs Temperate N Atlantic),Temperate Southern Africa,4889,0.01,2.7,1.992,3.738
-Year penalised too,Marine realm (vs Temperate N Atlantic),Tropical Atlantic,4889,0.01,4.764,3.778,6.769
-Year penalised too,Marine realm (vs Temperate N Atlantic),Eastern Indo-Pacific,4889,0.01,1.875,1.351,2.661
-Year penalised too,Marine realm (vs Temperate N Atlantic),Western Indo-Pacific,4889,0.01,6.95,5.248,10.45
-Year penalised too,Marine realm (vs Temperate N Atlantic),Temperate N Pacific,4889,0.01,2.248,1.569,3.276
-Year penalised too,Marine realm (vs Temperate N Atlantic),Tropical Eastern Pacific,4889,0.01,7.331,3.006,16.41
-Year penalised too,Marine realm (vs Temperate N Atlantic),Temperate South America,4889,0.01,3.003,0.7754,7.82
-Year penalised too,Age (vs 18–24),0–9,4889,0.01,0.6252,0.3434,1.033
-Year penalised too,Age (vs 18–24),10–17,4889,0.01,0.7582,0.5542,0.9931
-Year penalised too,Age (vs 18–24),25–34,4889,0.01,0.9596,0.7174,1.323
-Year penalised too,Age (vs 18–24),35–49,4889,0.01,0.9593,0.6812,1.324
-Year penalised too,Age (vs 18–24),50+,4889,0.01,1.476,1.078,2.102
-Year penalised too,Age (vs 18–24),Not recorded,4889,0.01,0.6182,0.4663,0.8145
-Year penalised too,Time of day (vs morning),Midday,4889,0.01,0.978,0.7263,1.312
-Year penalised too,Time of day (vs morning),Afternoon,4889,0.01,0.9598,0.7437,1.276
-Year penalised too,Time of day (vs morning),Evening,4889,0.01,0.7482,0.5181,1.018
-Year penalised too,Time of day (vs morning),Night,4889,0.01,0.8391,0.4239,1.628
-Year penalised too,Time of day (vs morning),Not recorded,4889,0.01,0.8256,0.6674,1.062
-Year penalised too,Other,Female (vs male),4889,0.01,0.8046,0.6169,1.038
-Year penalised too,Other,Winter (vs summer),4889,0.01,1.719,1.358,2.236
-Year penalised too,Other,Year 1950 (vs 2010),4889,0.01,3.39,2.713,4.583
-0/1 columns standardised,Activity (vs swimming),Surfing,4889,63.1,0.3331,0.2636,0.422
-0/1 columns standardised,Activity (vs swimming),Wading,4889,63.1,0.4519,0.3404,0.5967
-0/1 columns standardised,Activity (vs swimming),Diving,4889,63.1,0.5714,0.4316,0.7401
-0/1 columns standardised,Activity (vs swimming),Fishing,4889,63.1,0.7232,0.5548,0.9039
-0/1 columns standardised,Activity (vs swimming),Spearfishing,4889,63.1,0.4704,0.337,0.625
-0/1 columns standardised,Activity (vs swimming),Other (e.g. fell overboard),4889,63.1,1.307,0.9873,1.687
-0/1 columns standardised,Activity (vs swimming),Not recorded,4889,63.1,0.6896,0.4756,0.9133
-0/1 columns standardised,Marine realm (vs Temperate N Atlantic),Temperate Australasia,4889,63.1,2.495,1.953,3.119
-0/1 columns standardised,Marine realm (vs Temperate N Atlantic),Central Indo-Pacific,4889,63.1,3.386,2.641,4.311
-0/1 columns standardised,Marine realm (vs Temperate N Atlantic),Temperate Southern Africa,4889,63.1,2.45,1.876,3.274
-0/1 columns standardised,Marine realm (vs Temperate N Atlantic),Tropical Atlantic,4889,63.1,4.186,3.391,5.737
-0/1 columns standardised,Marine realm (vs Temperate N Atlantic),Eastern Indo-Pacific,4889,63.1,1.764,1.327,2.408
-0/1 columns standardised,Marine realm (vs Temperate N Atlantic),Western Indo-Pacific,4889,63.1,6.016,4.631,8.659
-0/1 columns standardised,Marine realm (vs Temperate N Atlantic),Temperate N Pacific,4889,63.1,2.074,1.524,2.886
-0/1 columns standardised,Marine realm (vs Temperate N Atlantic),Tropical Eastern Pacific,4889,63.1,6.245,2.755,12.8
-0/1 columns standardised,Marine realm (vs Temperate N Atlantic),Temperate South America,4889,63.1,2.74,0.8439,6.578
-0/1 columns standardised,Age (vs 18–24),0–9,4889,63.1,0.6605,0.4025,1.019
-0/1 columns standardised,Age (vs 18–24),10–17,4889,63.1,0.7721,0.5838,0.987
-0/1 columns standardised,Age (vs 18–24),25–34,4889,63.1,0.9689,0.7453,1.286
-0/1 columns standardised,Age (vs 18–24),35–49,4889,63.1,0.9692,0.7152,1.291
-0/1 columns standardised,Age (vs 18–24),50+,4889,63.1,1.441,1.083,1.978
-0/1 columns standardised,Age (vs 18–24),Not recorded,4889,63.1,0.6501,0.51,0.8315
-0/1 columns standardised,Time of day (vs morning),Midday,4889,63.1,0.9759,0.7491,1.271
-0/1 columns standardised,Time of day (vs morning),Afternoon,4889,63.1,0.9637,0.7649,1.243
-0/1 columns standardised,Time of day (vs morning),Evening,4889,63.1,0.7667,0.5588,1.006
-0/1 columns standardised,Time of day (vs morning),Night,4889,63.1,0.8805,0.482,1.606
-0/1 columns standardised,Time of day (vs morning),Not recorded,4889,63.1,0.8445,0.7019,1.054
-0/1 columns standardised,Other,Female (vs male),4889,63.1,0.836,0.6591,1.054
-0/1 columns standardised,Other,Winter (vs summer),4889,63.1,1.645,1.337,2.076
-0/1 columns standardised,Other,Year 1950 (vs 2010),4889,63.1,3.442,2.769,4.566
+Main analysis,Activity (vs swimming),Surfing,4889,10,0.3112,0.2482,0.3947
+Main analysis,Activity (vs swimming),Wading,4889,10,0.4695,0.3611,0.6119
+Main analysis,Activity (vs swimming),Diving,4889,10,0.5838,0.4451,0.7549
+Main analysis,Activity (vs swimming),Fishing,4889,10,0.715,0.5512,0.8786
+Main analysis,Activity (vs swimming),Spearfishing,4889,10,0.4702,0.3448,0.6146
+Main analysis,Activity (vs swimming),Other (e.g. fell overboard),4889,10,1.179,0.9036,1.502
+Main analysis,Activity (vs swimming),Not recorded,4889,10,0.669,0.4821,0.8592
+Main analysis,Marine realm (vs Temperate N Atlantic),Temperate Australasia,4889,10,2.564,2.036,3.184
+Main analysis,Marine realm (vs Temperate N Atlantic),Central Indo-Pacific,4889,10,3.479,2.73,4.346
+Main analysis,Marine realm (vs Temperate N Atlantic),Temperate Southern Africa,4889,10,2.581,2.024,3.376
+Main analysis,Marine realm (vs Temperate N Atlantic),Tropical Atlantic,4889,10,4.127,3.372,5.553
+Main analysis,Marine realm (vs Temperate N Atlantic),Eastern Indo-Pacific,4889,10,1.894,1.472,2.493
+Main analysis,Marine realm (vs Temperate N Atlantic),Western Indo-Pacific,4889,10,5.507,4.26,7.677
+Main analysis,Marine realm (vs Temperate N Atlantic),Temperate N Pacific,4889,10,2.248,1.723,3.014
+Main analysis,Marine realm (vs Temperate N Atlantic),Tropical Eastern Pacific,4889,10,4.259,2.584,6.553
+Main analysis,Marine realm (vs Temperate N Atlantic),Temperate South America,4889,10,2.763,2,3.852
+Main analysis,Age (vs 18–24),0–9,4889,10,0.7391,0.5441,1.01
+Main analysis,Age (vs 18–24),10–17,4889,10,0.7783,0.5897,0.9864
+Main analysis,Age (vs 18–24),25–34,4889,10,0.9497,0.7425,1.258
+Main analysis,Age (vs 18–24),35–49,4889,10,0.936,0.7005,1.242
+Main analysis,Age (vs 18–24),50+,4889,10,1.3,0.997,1.732
+Main analysis,Age (vs 18–24),Not recorded,4889,10,0.6531,0.5254,0.8356
+Main analysis,Time of day (vs morning),Midday,4889,10,0.9701,0.7535,1.247
+Main analysis,Time of day (vs morning),Afternoon,4889,10,0.9758,0.781,1.249
+Main analysis,Time of day (vs morning),Evening,4889,10,0.7819,0.5867,1.008
+Main analysis,Time of day (vs morning),Night,4889,10,0.916,0.6709,1.322
+Main analysis,Time of day (vs morning),Not recorded,4889,10,0.8918,0.742,1.107
+Main analysis,Other,Female (vs male),4889,10,0.8487,0.6758,1.065
+Main analysis,Other,Winter (vs summer),4889,10,1.699,1.36,2.174
+Main analysis,Other,Year 1950 (vs 2010),4889,10,2.857,2.542,3.38
+With shark species and size,Activity (vs swimming),Surfing,4889,1,0.2504,0.1888,0.3232
+With shark species and size,Activity (vs swimming),Wading,4889,1,0.4913,0.3447,0.6847
+With shark species and size,Activity (vs swimming),Diving,4889,1,0.484,0.361,0.6493
+With shark species and size,Activity (vs swimming),Fishing,4889,1,0.6555,0.4717,0.8427
+With shark species and size,Activity (vs swimming),Spearfishing,4889,1,0.4579,0.3096,0.6392
+With shark species and size,Activity (vs swimming),Other (e.g. fell overboard),4889,1,1.268,0.9371,1.676
+With shark species and size,Activity (vs swimming),Not recorded,4889,1,0.6155,0.406,0.8389
+With shark species and size,Marine realm (vs Temperate N Atlantic),Temperate Australasia,4889,1,2.475,1.892,3.192
+With shark species and size,Marine realm (vs Temperate N Atlantic),Central Indo-Pacific,4889,1,3.591,2.706,4.708
+With shark species and size,Marine realm (vs Temperate N Atlantic),Temperate Southern Africa,4889,1,2.304,1.724,3.227
+With shark species and size,Marine realm (vs Temperate N Atlantic),Tropical Atlantic,4889,1,5.039,3.902,7.133
+With shark species and size,Marine realm (vs Temperate N Atlantic),Eastern Indo-Pacific,4889,1,1.837,1.297,2.7
+With shark species and size,Marine realm (vs Temperate N Atlantic),Western Indo-Pacific,4889,1,6.675,4.878,10.23
+With shark species and size,Marine realm (vs Temperate N Atlantic),Temperate N Pacific,4889,1,0.9739,0.6127,1.477
+With shark species and size,Marine realm (vs Temperate N Atlantic),Tropical Eastern Pacific,4889,1,6.73,2.872,14.36
+With shark species and size,Marine realm (vs Temperate N Atlantic),Temperate South America,4889,1,2.154,0.8936,4.623
+With shark species and size,Age (vs 18–24),0–9,4889,1,0.7292,0.4149,1.183
+With shark species and size,Age (vs 18–24),10–17,4889,1,0.7645,0.5496,1.009
+With shark species and size,Age (vs 18–24),25–34,4889,1,0.8919,0.6608,1.192
+With shark species and size,Age (vs 18–24),35–49,4889,1,0.9521,0.675,1.3
+With shark species and size,Age (vs 18–24),50+,4889,1,1.409,0.9934,2.048
+With shark species and size,Age (vs 18–24),Not recorded,4889,1,0.6175,0.4666,0.8161
+With shark species and size,Time of day (vs morning),Midday,4889,1,1.01,0.7328,1.367
+With shark species and size,Time of day (vs morning),Afternoon,4889,1,1.027,0.8006,1.366
+With shark species and size,Time of day (vs morning),Evening,4889,1,0.8376,0.5896,1.151
+With shark species and size,Time of day (vs morning),Night,4889,1,1.269,0.6982,2.399
+With shark species and size,Time of day (vs morning),Not recorded,4889,1,0.9703,0.7632,1.258
+With shark species and size,Other,Female (vs male),4889,1,0.8131,0.6217,1.064
+With shark species and size,Other,Winter (vs summer),4889,1,1.446,1.13,1.914
+With shark species and size,Other,Year 1950 (vs 2010),4889,1,2.666,2.32,3.228
+Only attacks with known species,Activity (vs swimming),Surfing,1607,6.31,0.3587,0.2589,0.4744
+Only attacks with known species,Activity (vs swimming),Wading,1607,6.31,0.3188,0.2091,0.4657
+Only attacks with known species,Activity (vs swimming),Diving,1607,6.31,0.5918,0.3998,0.8525
+Only attacks with known species,Activity (vs swimming),Fishing,1607,6.31,0.5178,0.323,0.7865
+Only attacks with known species,Activity (vs swimming),Spearfishing,1607,6.31,0.3847,0.2399,0.5797
+Only attacks with known species,Activity (vs swimming),Other (e.g. fell overboard),1607,6.31,0.7728,0.4908,1.138
+Only attacks with known species,Activity (vs swimming),Not recorded,1607,6.31,0.6778,0.4232,1.132
+Only attacks with known species,Marine realm (vs Temperate N Atlantic),Temperate Australasia,1607,6.31,2.525,1.827,3.543
+Only attacks with known species,Marine realm (vs Temperate N Atlantic),Central Indo-Pacific,1607,6.31,2.216,1.511,3.309
+Only attacks with known species,Marine realm (vs Temperate N Atlantic),Temperate Southern Africa,1607,6.31,1.793,1.213,2.687
+Only attacks with known species,Marine realm (vs Temperate N Atlantic),Tropical Atlantic,1607,6.31,1.542,1.067,2.4
+Only attacks with known species,Marine realm (vs Temperate N Atlantic),Eastern Indo-Pacific,1607,6.31,1.1,0.7208,1.745
+Only attacks with known species,Marine realm (vs Temperate N Atlantic),Western Indo-Pacific,1607,6.31,3.098,1.905,4.925
+Only attacks with known species,Marine realm (vs Temperate N Atlantic),Temperate N Pacific,1607,6.31,1.233,0.7942,2.002
+Only attacks with known species,Marine realm (vs Temperate N Atlantic),Tropical Eastern Pacific,1607,6.31,1.861,1.224,2.98
+Only attacks with known species,Marine realm (vs Temperate N Atlantic),Temperate South America,1607,6.31,1.902,1.199,3.276
+Only attacks with known species,Age (vs 18–24),0–9,1607,6.31,0.594,0.4151,0.8746
+Only attacks with known species,Age (vs 18–24),10–17,1607,6.31,0.7756,0.5398,1.178
+Only attacks with known species,Age (vs 18–24),25–34,1607,6.31,1.071,0.742,1.605
+Only attacks with known species,Age (vs 18–24),35–49,1607,6.31,0.9446,0.6198,1.351
+Only attacks with known species,Age (vs 18–24),50+,1607,6.31,1.378,0.9285,2.11
+Only attacks with known species,Age (vs 18–24),Not recorded,1607,6.31,0.5872,0.4109,0.8237
+Only attacks with known species,Time of day (vs morning),Midday,1607,6.31,1.07,0.6824,1.563
+Only attacks with known species,Time of day (vs morning),Afternoon,1607,6.31,1.167,0.8812,1.627
+Only attacks with known species,Time of day (vs morning),Evening,1607,6.31,0.75,0.5084,1.064
+Only attacks with known species,Time of day (vs morning),Night,1607,6.31,0.818,0.5807,1.173
+Only attacks with known species,Time of day (vs morning),Not recorded,1607,6.31,0.6995,0.5134,0.9699
+Only attacks with known species,Other,Female (vs male),1607,6.31,1.11,0.7708,1.552
+Only attacks with known species,Other,Winter (vs summer),1607,6.31,1.65,1.137,2.412
+Only attacks with known species,Other,Year 1950 (vs 2010),1607,6.31,3.003,2.263,4.268
+Years from 1900,Activity (vs swimming),Surfing,4605,10,0.3171,0.2516,0.376
+Years from 1900,Activity (vs swimming),Wading,4605,10,0.4653,0.3556,0.617
+Years from 1900,Activity (vs swimming),Diving,4605,10,0.5524,0.4291,0.7233
+Years from 1900,Activity (vs swimming),Fishing,4605,10,0.6784,0.514,0.8759
+Years from 1900,Activity (vs swimming),Spearfishing,4605,10,0.4596,0.3526,0.5849
+Years from 1900,Activity (vs swimming),Other (e.g. fell overboard),4605,10,0.9656,0.7218,1.271
+Years from 1900,Activity (vs swimming),Not recorded,4605,10,0.6717,0.5051,0.8786
+Years from 1900,Marine realm (vs Temperate N Atlantic),Temperate Australasia,4605,10,2.9,2.348,3.774
+Years from 1900,Marine realm (vs Temperate N Atlantic),Central Indo-Pacific,4605,10,3.876,3.12,4.861
+Years from 1900,Marine realm (vs Temperate N Atlantic),Temperate Southern Africa,4605,10,2.746,2.06,3.735
+Years from 1900,Marine realm (vs Temperate N Atlantic),Tropical Atlantic,4605,10,4.467,3.352,5.737
+Years from 1900,Marine realm (vs Temperate N Atlantic),Eastern Indo-Pacific,4605,10,2.081,1.58,2.843
+Years from 1900,Marine realm (vs Temperate N Atlantic),Western Indo-Pacific,4605,10,6.273,4.699,8.371
+Years from 1900,Marine realm (vs Temperate N Atlantic),Temperate N Pacific,4605,10,2.491,1.788,3.476
+Years from 1900,Marine realm (vs Temperate N Atlantic),Tropical Eastern Pacific,4605,10,4.554,3.054,6.627
+Years from 1900,Marine realm (vs Temperate N Atlantic),Temperate South America,4605,10,2.938,2.076,4.161
+Years from 1900,Age (vs 18–24),0–9,4605,10,0.7753,0.5669,1.075
+Years from 1900,Age (vs 18–24),10–17,4605,10,0.7953,0.6155,1.015
+Years from 1900,Age (vs 18–24),25–34,4605,10,0.9764,0.7425,1.272
+Years from 1900,Age (vs 18–24),35–49,4605,10,1.016,0.7806,1.336
+Years from 1900,Age (vs 18–24),50+,4605,10,1.39,0.9875,1.821
+Years from 1900,Age (vs 18–24),Not recorded,4605,10,0.662,0.5052,0.8346
+Years from 1900,Time of day (vs morning),Midday,4605,10,0.9007,0.6491,1.165
+Years from 1900,Time of day (vs morning),Afternoon,4605,10,0.934,0.7501,1.191
+Years from 1900,Time of day (vs morning),Evening,4605,10,0.7359,0.5462,0.9543
+Years from 1900,Time of day (vs morning),Night,4605,10,0.8625,0.6036,1.298
+Years from 1900,Time of day (vs morning),Not recorded,4605,10,0.8465,0.6692,1.06
+Years from 1900,Other,Female (vs male),4605,10,0.9187,0.729,1.179
+Years from 1900,Other,Winter (vs summer),4605,10,1.71,1.331,2.217
+Years from 1900,Other,Year 1950 (vs 2010),4605,10,3.396,2.903,4.045
+Years from 1950,Activity (vs swimming),Surfing,3902,6.31,0.3135,0.2407,0.3972
+Years from 1950,Activity (vs swimming),Wading,3902,6.31,0.3703,0.2537,0.5218
+Years from 1950,Activity (vs swimming),Diving,3902,6.31,0.6892,0.5012,0.9247
+Years from 1950,Activity (vs swimming),Fishing,3902,6.31,0.6273,0.4354,0.8407
+Years from 1950,Activity (vs swimming),Spearfishing,3902,6.31,0.4146,0.2883,0.5717
+Years from 1950,Activity (vs swimming),Other (e.g. fell overboard),3902,6.31,0.6866,0.4802,0.9924
+Years from 1950,Activity (vs swimming),Not recorded,3902,6.31,0.7108,0.5128,0.973
+Years from 1950,Marine realm (vs Temperate N Atlantic),Temperate Australasia,3902,6.31,4.043,2.915,5.456
+Years from 1950,Marine realm (vs Temperate N Atlantic),Central Indo-Pacific,3902,6.31,6.986,5.309,9.926
+Years from 1950,Marine realm (vs Temperate N Atlantic),Temperate Southern Africa,3902,6.31,4.114,2.916,5.911
+Years from 1950,Marine realm (vs Temperate N Atlantic),Tropical Atlantic,3902,6.31,5.718,4.116,8.153
+Years from 1950,Marine realm (vs Temperate N Atlantic),Eastern Indo-Pacific,3902,6.31,2.807,1.994,3.977
+Years from 1950,Marine realm (vs Temperate N Atlantic),Western Indo-Pacific,3902,6.31,9.729,6.962,13.99
+Years from 1950,Marine realm (vs Temperate N Atlantic),Temperate N Pacific,3902,6.31,3.446,2.304,4.763
+Years from 1950,Marine realm (vs Temperate N Atlantic),Tropical Eastern Pacific,3902,6.31,7.387,4.571,11.83
+Years from 1950,Marine realm (vs Temperate N Atlantic),Temperate South America,3902,6.31,3.902,2.609,5.888
+Years from 1950,Age (vs 18–24),0–9,3902,6.31,0.667,0.4585,0.978
+Years from 1950,Age (vs 18–24),10–17,3902,6.31,0.774,0.5736,1.048
+Years from 1950,Age (vs 18–24),25–34,3902,6.31,0.8711,0.6399,1.184
+Years from 1950,Age (vs 18–24),35–49,3902,6.31,1.01,0.7512,1.391
+Years from 1950,Age (vs 18–24),50+,3902,6.31,1.3,0.9374,1.843
+Years from 1950,Age (vs 18–24),Not recorded,3902,6.31,0.6515,0.5062,0.8471
+Years from 1950,Time of day (vs morning),Midday,3902,6.31,0.9799,0.6874,1.333
+Years from 1950,Time of day (vs morning),Afternoon,3902,6.31,0.9563,0.7321,1.235
+Years from 1950,Time of day (vs morning),Evening,3902,6.31,0.7554,0.549,1.05
+Years from 1950,Time of day (vs morning),Night,3902,6.31,0.9836,0.6141,1.531
+Years from 1950,Time of day (vs morning),Not recorded,3902,6.31,0.8946,0.6827,1.153
+Years from 1950,Other,Female (vs male),3902,6.31,0.8935,0.6621,1.147
+Years from 1950,Other,Winter (vs summer),3902,6.31,1.956,1.448,2.624
+Years from 1950,Other,Year 1950 (vs 2010),3902,6.31,3.102,2.44,4.171
+One attack per country and month,Activity (vs swimming),Surfing,3379,6.31,0.3107,0.2378,0.396
+One attack per country and month,Activity (vs swimming),Wading,3379,6.31,0.4784,0.3407,0.6632
+One attack per country and month,Activity (vs swimming),Diving,3379,6.31,0.5635,0.4162,0.7426
+One attack per country and month,Activity (vs swimming),Fishing,3379,6.31,0.738,0.5562,0.9418
+One attack per country and month,Activity (vs swimming),Spearfishing,3379,6.31,0.435,0.3255,0.5813
+One attack per country and month,Activity (vs swimming),Other (e.g. fell overboard),3379,6.31,1.259,0.977,1.68
+One attack per country and month,Activity (vs swimming),Not recorded,3379,6.31,0.6408,0.4689,0.8919
+One attack per country and month,Marine realm (vs Temperate N Atlantic),Temperate Australasia,3379,6.31,2.257,1.726,2.905
+One attack per country and month,Marine realm (vs Temperate N Atlantic),Central Indo-Pacific,3379,6.31,2.649,2.112,3.368
+One attack per country and month,Marine realm (vs Temperate N Atlantic),Temperate Southern Africa,3379,6.31,2.045,1.511,2.77
+One attack per country and month,Marine realm (vs Temperate N Atlantic),Tropical Atlantic,3379,6.31,3.417,2.641,4.435
+One attack per country and month,Marine realm (vs Temperate N Atlantic),Eastern Indo-Pacific,3379,6.31,1.508,1.082,2.082
+One attack per country and month,Marine realm (vs Temperate N Atlantic),Western Indo-Pacific,3379,6.31,4.854,3.66,6.886
+One attack per country and month,Marine realm (vs Temperate N Atlantic),Temperate N Pacific,3379,6.31,1.871,1.314,2.669
+One attack per country and month,Marine realm (vs Temperate N Atlantic),Tropical Eastern Pacific,3379,6.31,4.14,2.629,6.697
+One attack per country and month,Marine realm (vs Temperate N Atlantic),Temperate South America,3379,6.31,2.396,1.557,3.748
+One attack per country and month,Age (vs 18–24),0–9,3379,6.31,0.9877,0.6744,1.467
+One attack per country and month,Age (vs 18–24),10–17,3379,6.31,0.8655,0.6366,1.128
+One attack per country and month,Age (vs 18–24),25–34,3379,6.31,0.8934,0.6669,1.201
+One attack per country and month,Age (vs 18–24),35–49,3379,6.31,0.9637,0.6944,1.355
+One attack per country and month,Age (vs 18–24),50+,3379,6.31,1.469,1.037,2.071
+One attack per country and month,Age (vs 18–24),Not recorded,3379,6.31,0.7376,0.5624,0.9388
+One attack per country and month,Time of day (vs morning),Midday,3379,6.31,0.9828,0.6779,1.375
+One attack per country and month,Time of day (vs morning),Afternoon,3379,6.31,1.064,0.7851,1.438
+One attack per country and month,Time of day (vs morning),Evening,3379,6.31,0.8102,0.5684,1.163
+One attack per country and month,Time of day (vs morning),Night,3379,6.31,0.8631,0.529,1.349
+One attack per country and month,Time of day (vs morning),Not recorded,3379,6.31,0.877,0.6875,1.135
+One attack per country and month,Other,Female (vs male),3379,6.31,0.7776,0.5785,1.019
+One attack per country and month,Other,Winter (vs summer),3379,6.31,1.608,1.277,2.064
+One attack per country and month,Other,Year 1950 (vs 2010),3379,6.31,2.492,2.196,2.883
+Year penalised too,Activity (vs swimming),Surfing,4889,10,0.3078,0.2458,0.3897
+Year penalised too,Activity (vs swimming),Wading,4889,10,0.4686,0.3605,0.6108
+Year penalised too,Activity (vs swimming),Diving,4889,10,0.5817,0.4439,0.7516
+Year penalised too,Activity (vs swimming),Fishing,4889,10,0.7136,0.5497,0.8751
+Year penalised too,Activity (vs swimming),Spearfishing,4889,10,0.4666,0.3423,0.6085
+Year penalised too,Activity (vs swimming),Other (e.g. fell overboard),4889,10,1.182,0.9055,1.505
+Year penalised too,Activity (vs swimming),Not recorded,4889,10,0.6667,0.4805,0.8556
+Year penalised too,Marine realm (vs Temperate N Atlantic),Temperate Australasia,4889,10,2.571,2.045,3.19
+Year penalised too,Marine realm (vs Temperate N Atlantic),Central Indo-Pacific,4889,10,3.478,2.732,4.345
+Year penalised too,Marine realm (vs Temperate N Atlantic),Temperate Southern Africa,4889,10,2.584,2.027,3.378
+Year penalised too,Marine realm (vs Temperate N Atlantic),Tropical Atlantic,4889,10,4.112,3.359,5.523
+Year penalised too,Marine realm (vs Temperate N Atlantic),Eastern Indo-Pacific,4889,10,1.89,1.47,2.488
+Year penalised too,Marine realm (vs Temperate N Atlantic),Western Indo-Pacific,4889,10,5.484,4.251,7.648
+Year penalised too,Marine realm (vs Temperate N Atlantic),Temperate N Pacific,4889,10,2.244,1.72,3.007
+Year penalised too,Marine realm (vs Temperate N Atlantic),Tropical Eastern Pacific,4889,10,4.253,2.582,6.539
+Year penalised too,Marine realm (vs Temperate N Atlantic),Temperate South America,4889,10,2.757,1.997,3.844
+Year penalised too,Age (vs 18–24),0–9,4889,10,0.7364,0.5425,1.007
+Year penalised too,Age (vs 18–24),10–17,4889,10,0.7786,0.5901,0.9858
+Year penalised too,Age (vs 18–24),25–34,4889,10,0.9479,0.7412,1.254
+Year penalised too,Age (vs 18–24),35–49,4889,10,0.9322,0.6991,1.236
+Year penalised too,Age (vs 18–24),50+,4889,10,1.29,0.9881,1.715
+Year penalised too,Age (vs 18–24),Not recorded,4889,10,0.6577,0.5296,0.8408
+Year penalised too,Time of day (vs morning),Midday,4889,10,0.9707,0.7539,1.247
+Year penalised too,Time of day (vs morning),Afternoon,4889,10,0.9759,0.7814,1.248
+Year penalised too,Time of day (vs morning),Evening,4889,10,0.7827,0.588,1.01
+Year penalised too,Time of day (vs morning),Night,4889,10,0.9167,0.6706,1.324
+Year penalised too,Time of day (vs morning),Not recorded,4889,10,0.8966,0.747,1.113
+Year penalised too,Other,Female (vs male),4889,10,0.8425,0.6717,1.057
+Year penalised too,Other,Winter (vs summer),4889,10,1.69,1.354,2.159
+Year penalised too,Other,Year 1950 (vs 2010),4889,10,2.795,2.49,3.29
+0/1 columns standardised,Activity (vs swimming),Surfing,4889,63.1,0.3204,0.2569,0.403
+0/1 columns standardised,Activity (vs swimming),Wading,4889,63.1,0.4504,0.339,0.6033
+0/1 columns standardised,Activity (vs swimming),Diving,4889,63.1,0.5841,0.4431,0.7632
+0/1 columns standardised,Activity (vs swimming),Fishing,4889,63.1,0.7294,0.5569,0.9194
+0/1 columns standardised,Activity (vs swimming),Spearfishing,4889,63.1,0.4591,0.3266,0.6102
+0/1 columns standardised,Activity (vs swimming),Other (e.g. fell overboard),4889,63.1,1.293,0.9772,1.672
+0/1 columns standardised,Activity (vs swimming),Not recorded,4889,63.1,0.6731,0.4726,0.8892
+0/1 columns standardised,Marine realm (vs Temperate N Atlantic),Temperate Australasia,4889,63.1,2.502,1.984,3.107
+0/1 columns standardised,Marine realm (vs Temperate N Atlantic),Central Indo-Pacific,4889,63.1,3.447,2.712,4.321
+0/1 columns standardised,Marine realm (vs Temperate N Atlantic),Temperate Southern Africa,4889,63.1,2.516,1.959,3.337
+0/1 columns standardised,Marine realm (vs Temperate N Atlantic),Tropical Atlantic,4889,63.1,4.179,3.393,5.681
+0/1 columns standardised,Marine realm (vs Temperate N Atlantic),Eastern Indo-Pacific,4889,63.1,1.752,1.321,2.378
+0/1 columns standardised,Marine realm (vs Temperate N Atlantic),Western Indo-Pacific,4889,63.1,5.833,4.464,8.269
+0/1 columns standardised,Marine realm (vs Temperate N Atlantic),Temperate N Pacific,4889,63.1,2.092,1.536,2.892
+0/1 columns standardised,Marine realm (vs Temperate N Atlantic),Tropical Eastern Pacific,4889,63.1,6.173,2.888,12.26
+0/1 columns standardised,Marine realm (vs Temperate N Atlantic),Temperate South America,4889,63.1,2.752,0.881,6.449
+0/1 columns standardised,Age (vs 18–24),0–9,4889,63.1,0.654,0.4033,0.9964
+0/1 columns standardised,Age (vs 18–24),10–17,4889,63.1,0.7774,0.5878,0.9878
+0/1 columns standardised,Age (vs 18–24),25–34,4889,63.1,0.9589,0.7449,1.288
+0/1 columns standardised,Age (vs 18–24),35–49,4889,63.1,0.9403,0.6958,1.253
+0/1 columns standardised,Age (vs 18–24),50+,4889,63.1,1.385,1.037,1.898
+0/1 columns standardised,Age (vs 18–24),Not recorded,4889,63.1,0.6522,0.5228,0.8355
+0/1 columns standardised,Time of day (vs morning),Midday,4889,63.1,0.9855,0.7564,1.284
+0/1 columns standardised,Time of day (vs morning),Afternoon,4889,63.1,0.9766,0.7798,1.248
+0/1 columns standardised,Time of day (vs morning),Evening,4889,63.1,0.7689,0.5642,1.011
+0/1 columns standardised,Time of day (vs morning),Night,4889,63.1,0.8991,0.5019,1.599
+0/1 columns standardised,Time of day (vs morning),Not recorded,4889,63.1,0.8745,0.7258,1.081
+0/1 columns standardised,Other,Female (vs male),4889,63.1,0.8311,0.6522,1.061
+0/1 columns standardised,Other,Winter (vs summer),4889,63.1,1.613,1.309,2.03
+0/1 columns standardised,Other,Year 1950 (vs 2010),4889,63.1,2.87,2.552,3.405
