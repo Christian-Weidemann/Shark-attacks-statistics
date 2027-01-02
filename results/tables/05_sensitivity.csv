@@ -89,6 +89,36 @@ Only attacks with known species,Time of day (vs morning),Not recorded,1607,6.31,
 Only attacks with known species,Other,Female (vs male),1607,6.31,1.11,0.7708,1.552
 Only attacks with known species,Other,Winter (vs summer),1607,6.31,1.65,1.137,2.412
 Only attacks with known species,Other,Year 1950 (vs 2010),1607,6.31,3.003,2.263,4.268
+Only fully recorded attacks,Activity (vs swimming),Surfing,2309,3.981,0.3828,0.2741,0.5078
+Only fully recorded attacks,Activity (vs swimming),Wading,2309,3.981,0.4383,0.2791,0.6314
+Only fully recorded attacks,Activity (vs swimming),Diving,2309,3.981,0.9178,0.5749,1.37
+Only fully recorded attacks,Activity (vs swimming),Fishing,2309,3.981,0.4572,0.2821,0.7322
+Only fully recorded attacks,Activity (vs swimming),Spearfishing,2309,3.981,0.4678,0.3095,0.6809
+Only fully recorded attacks,Activity (vs swimming),Other (e.g. fell overboard),2309,3.981,1.107,0.659,1.742
+Only fully recorded attacks,Activity (vs swimming),Not recorded,2309,3.981,,,
+Only fully recorded attacks,Marine realm (vs Temperate N Atlantic),Temperate Australasia,2309,3.981,7.124,5.119,10.02
+Only fully recorded attacks,Marine realm (vs Temperate N Atlantic),Central Indo-Pacific,2309,3.981,7.649,4.928,12.48
+Only fully recorded attacks,Marine realm (vs Temperate N Atlantic),Temperate Southern Africa,2309,3.981,4.31,3.015,6.147
+Only fully recorded attacks,Marine realm (vs Temperate N Atlantic),Tropical Atlantic,2309,3.981,5.285,3.3,8.167
+Only fully recorded attacks,Marine realm (vs Temperate N Atlantic),Eastern Indo-Pacific,2309,3.981,2.311,1.416,3.617
+Only fully recorded attacks,Marine realm (vs Temperate N Atlantic),Western Indo-Pacific,2309,3.981,10.97,6.358,18.15
+Only fully recorded attacks,Marine realm (vs Temperate N Atlantic),Temperate N Pacific,2309,3.981,3.659,2.335,5.674
+Only fully recorded attacks,Marine realm (vs Temperate N Atlantic),Tropical Eastern Pacific,2309,3.981,7.167,3.615,13.25
+Only fully recorded attacks,Marine realm (vs Temperate N Atlantic),Temperate South America,2309,3.981,3.518,2.46,4.801
+Only fully recorded attacks,Age (vs 18–24),0–9,2309,3.981,0.7488,0.4786,1.151
+Only fully recorded attacks,Age (vs 18–24),10–17,2309,3.981,0.9065,0.6524,1.283
+Only fully recorded attacks,Age (vs 18–24),25–34,2309,3.981,1.063,0.7649,1.492
+Only fully recorded attacks,Age (vs 18–24),35–49,2309,3.981,0.9818,0.6733,1.38
+Only fully recorded attacks,Age (vs 18–24),50+,2309,3.981,1.345,0.8516,1.971
+Only fully recorded attacks,Age (vs 18–24),Not recorded,2309,3.981,,,
+Only fully recorded attacks,Time of day (vs morning),Midday,2309,3.981,0.8598,0.564,1.221
+Only fully recorded attacks,Time of day (vs morning),Afternoon,2309,3.981,0.9633,0.7122,1.368
+Only fully recorded attacks,Time of day (vs morning),Evening,2309,3.981,0.6495,0.4384,0.9077
+Only fully recorded attacks,Time of day (vs morning),Night,2309,3.981,0.9982,0.519,1.798
+Only fully recorded attacks,Time of day (vs morning),Not recorded,2309,3.981,,,
+Only fully recorded attacks,Other,Female (vs male),2309,3.981,0.9959,0.7294,1.396
+Only fully recorded attacks,Other,Winter (vs summer),2309,3.981,1.888,1.326,2.868
+Only fully recorded attacks,Other,Year 1950 (vs 2010),2309,3.981,3.237,2.544,4.55
 Years from 1900,Activity (vs swimming),Surfing,4605,10,0.3171,0.2516,0.376
 Years from 1900,Activity (vs swimming),Wading,4605,10,0.4653,0.3556,0.617
 Years from 1900,Activity (vs swimming),Diving,4605,10,0.5524,0.4291,0.7233

@@ -20,17 +20,25 @@ B, SEED = 400, 42
 SHOWN = ["Surfing", "Spearfishing", "Wading", "Tropical Atlantic", "Western Indo-Pacific", "50+", "Female (vs male)",
          "Winter (vs summer)", "Year 1950 (vs 2010)"]
 
+def fully_recorded(d):
+    """Attacks where every factor of the main model is recorded. Shark species and size are not in that model."""
+    gaps = d[["season_missing", "activity_missing"]].eq(1).any(axis=1) | d[["time_of_day", "marine_realm", "sex", "age_band"]].isna().any(axis=1)
+    return d[~gaps]
+
+
 DATA = {"all": lambda d: d,
         "from 1900": lambda d: d[d["year"] >= 1900],
         "from 1950": lambda d: d[d["year"] >= 1950],
         "one per group": lambda d: d.sample(frac=1, random_state=SEED).drop_duplicates("event_group").sort_index(),
-        "species known": lambda d: d[d["species_missing"] == 0]}
+        "species known": lambda d: d[d["species_missing"] == 0],
+        "fully recorded": fully_recorded}
 
 # name: (rows, design options, model options)
 VARIANTS = {
     "Main analysis": ("all", {}, {}),
     "With shark species and size": ("all", {"shark": True}, {}),
     "Only attacks with known species": ("species known", {}, {}),
+    "Only fully recorded attacks": ("fully recorded", {}, {}),
     "Years from 1900": ("from 1900", {}, {}),
     "Years from 1950": ("from 1950", {}, {}),
     "One attack per country and month": ("one per group", {}, {}),
@@ -71,6 +79,8 @@ def main():
         t["low"], t["high"] = np.exp(percentile_interval(draws))
         parts.append(t)
     out = pd.concat(parts, ignore_index=True)
+    # Without missing values there is no "Not recorded" effect to estimate
+    out.loc[(out["variant"] == "Only fully recorded attacks") & (out["effect"] == "Not recorded"), ["odds_ratio", "low", "high"]] = np.nan
     save_table(out, "05_sensitivity")
     print(out[out["effect"].isin(SHOWN)].pivot_table(index="variant", columns="effect", values="odds_ratio", sort=False).round(2).to_string())
 

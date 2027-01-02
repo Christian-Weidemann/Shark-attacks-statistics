@@ -40,7 +40,7 @@ The clean file is still personal data, because 3.892 of the 4.889 rows have a un
 | Choice | Reason | Check |
 |---|---|---|
 | **Main model** leaves out shark species and size; **full model** adds them | Species is known for only 33% of attacks, and a death may change how well the shark is identified. That would leak the outcome into the predictors. | Both models are always reported |
-| Missing categories get their own "not recorded" level; missing shark size gets the mean plus a flag | Missingness is linked to fatality (exp. 1), so it carries information. Read these coefficients as record quality, not as causes. | Exp. 1 and 7 |
+| Missing categories get their own "not recorded" level; missing shark size gets the mean plus a flag | Missingness is linked to fatality (exp. 1), so it carries information. Read these coefficients as record quality, not as causes. | Exp. 1 and 7. Only the 2.309 attacks with every main-model factor recorded (exp. 5) |
 | Year has a linear effect on the log-odds and is not penalised | The fall in fatality looks close to linear, and one coefficient is easy to interpret. Penalising year would force the other coefficients to explain the time trend. | Year penalised (exp. 5) |
 | 0/1 columns are not standardised | Standardising penalises rare categories less. Unscaled, one λ means the same for each category. | Standardised (exp. 5): no real change |
 | Species with fewer than 20 attacks are pooled, inside each fold | Too few deaths to estimate each one | – |
@@ -92,7 +92,7 @@ The clean file is still personal data, because 3.892 of the 4.889 rows have a un
 
 - **Associations, not causes.** Medical care, distance to hospital and shark size are mostly unrecorded.
 - **Reporting bias.** Old or remote attacks were probably recorded more often if they were fatal. Part of the fall over time, and part of the differences between regions, may come from this.
-- **Region effects depend on record quality.** With only known-species attacks, the Tropical Atlantic odds ratio falls from 4,1 to 1,5, and the Western Indo-Pacific from 5,5 to 3,1.
+- **Region effects depend on record quality.** With only known-species attacks, the Tropical Atlantic odds ratio falls from 4,1 to 1,5, and the Western Indo-Pacific from 5,5 to 3,1. With only fully recorded attacks, the region effects grow instead: Temperate Australasia from 2,6 to 7,1, and the Western Indo-Pacific from 5,5 to 11,0. So the direction is reliable, but the size is not.
 - **The linear year effect is a simplification.** With year alone, the line predicts too many deaths for the 1860s (73%, observed 61%) and too few for the 2020s (10%, observed 15%).
 - **Ridge estimates are pulled towards zero on purpose.** The bootstrap intervals show their variability, but do not remove this bias.
 - **The main model's odds ratios are averages.** Experiment 8 shows that several of them differ between regions and periods.
