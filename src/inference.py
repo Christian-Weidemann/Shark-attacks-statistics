@@ -81,12 +81,71 @@ def shrink_rates(k, n, a, b, level=0.95):
 
 
 # ---------- Tests ----------
-def poisson_binomial_pvalue(k, p):
-    """Two-sided exact p-value for k deaths when attack i has its own fatality risk p[i]."""
+def _poisson_binomial(p):
+    """Probability of 0, 1, 2, ... deaths when attack i has its own fatality risk p[i]."""
     pmf = np.array([1.0])
     for pi in p:
         pmf = np.convolve(pmf, [1 - pi, pi])
+    return pmf
+
+
+def poisson_binomial_pvalue(k, p):
+    """Two-sided exact p-value for k deaths when attack i has its own fatality risk p[i]."""
+    pmf = _poisson_binomial(p)
     return float(min(1.0, 2 * min(pmf[: k + 1].sum(), pmf[k:].sum())))
+
+
+def poisson_binomial_z(k, p):
+    """z-value for k deaths: about N(0, 1) if the risks p are right. Counts half of P(k), because deaths are whole numbers."""
+    pmf = _poisson_binomial(p)
+    below, above = pmf[:k].sum() + pmf[k] / 2, pmf[k + 1:].sum() + pmf[k] / 2
+    return float(stats.norm.ppf(below) if below < above else -stats.norm.ppf(above))
+
+
+def bonferroni(p):
+    """Adjusted p-values that control the chance of any false alarm."""
+    return np.minimum(np.asarray(p, float) * len(p), 1)
+
+
+def holm(p):
+    """Like Bonferroni, but step-down: the i-th smallest p-value is multiplied by m - i + 1. Never weaker."""
+    p = np.asarray(p, float)
+    order = np.argsort(p)
+    out = np.empty(len(p))
+    out[order] = np.minimum(np.maximum.accumulate(p[order] * np.arange(len(p), 0, -1)), 1)
+    return out
+
+
+def local_fdr(z, pi0, mu, sd):
+    """Probability that a group with this z-value does not differ, in the model of two_group_fdr."""
+    null = pi0 * stats.norm.pdf(z)
+    return null / (null + (1 - pi0) * stats.norm.pdf(z, mu, sd))
+
+
+def two_group_fdr(z, tol=1e-7, max_iter=20000):
+    """Two-group model f(z) = pi0 N(0, 1) + (1 - pi0) N(mu, sd^2), sd >= 1, fitted by EM.
+
+    Returns (local false discovery rates, pi0, mu, sd). The local rate is the probability that a
+    group with this z-value does not differ. Efron fits f with a smooth curve instead, but that
+    needs hundreds of tests.
+    """
+    z = np.asarray(z, float)
+    fits = []
+    for pi0, mu, sd in ((0.5, 0.0, 3.0), (0.8, 0.0, 5.0), (0.5, 2.0, 2.0), (0.5, -2.0, 2.0)):
+        old = -np.inf
+        for _ in range(max_iter):
+            null, other = np.log(pi0) + stats.norm.logpdf(z), np.log1p(-pi0) + stats.norm.logpdf(z, mu, sd)
+            total = np.logaddexp(null, other)
+            fdr = np.exp(null - total)                          # E step
+            w = 1 - fdr                                         # M step
+            pi0 = np.clip(fdr.mean(), 1e-6, 1 - 1e-6)
+            mu = np.sum(w * z) / w.sum()
+            sd = max(1.0, np.sqrt(np.sum(w * (z - mu) ** 2) / w.sum()))
+            if total.sum() - old < tol:
+                break
+            old = total.sum()
+        fits.append((total.sum(), fdr, float(pi0), float(mu), float(sd)))
+    return max(fits, key=lambda f: f[0])[1:]
 
 
 def benjamini_hochberg(p, q=0.10):

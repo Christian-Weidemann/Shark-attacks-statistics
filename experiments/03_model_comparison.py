@@ -67,12 +67,12 @@ MODELS = {
     "Main: elastic net": lambda: PenalisedLogistic(SharkDesign(), alpha=0.5, lambdas=L1_GRID),
     "Main: lasso": lambda: PenalisedLogistic(SharkDesign(), alpha=1.0, lambdas=L1_GRID),
     "Main: ridge + interactions": lambda: PenalisedLogistic(SharkDesign(interactions=True), lambdas=np.logspace(2.5, 0, 8)),
-    "Main: boosted trees": lambda: Boosting({"year": "linear"}),
+    "Main: boosted trees": lambda: Boosting({}),
     "Full: no penalty": lambda: PenalisedLogistic(SharkDesign(shark=True, reference=True), lam=0),
     "Full: ridge": lambda: PenalisedLogistic(SharkDesign(shark=True)),
     "Full: elastic net": lambda: PenalisedLogistic(SharkDesign(shark=True), alpha=0.5, lambdas=L1_GRID),
     "Full: lasso": lambda: PenalisedLogistic(SharkDesign(shark=True), alpha=1.0, lambdas=L1_GRID),
-    "Full: boosted trees": lambda: Boosting({"year": "linear", "shark": True}),
+    "Full: boosted trees": lambda: Boosting({"shark": True}),
 }
 
 

@@ -61,7 +61,7 @@ save(fig, "02_baseline_odds_ratios")
 
 # ---------- Likelihood-ratio test per factor: drop it, refit, compare deviances ----------
 full = deviance(y, linear_predictor(Z, beta))
-groups = {"Year (spline)": "year", "Season": "season", "Time of day": "time_of_day", "Marine realm": "marine_realm",
+groups = {"Year": "year", "Season": "season", "Time of day": "time_of_day", "Marine realm": "marine_realm",
           "Activity": "act", "Sex": "sex", "Age": "age_band"}
 rows = []
 for name, prefix in groups.items():

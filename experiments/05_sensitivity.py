@@ -34,7 +34,6 @@ VARIANTS = {
     "Years from 1900": ("from 1900", {}, {}),
     "Years from 1950": ("from 1950", {}, {}),
     "One attack per country and month": ("one per group", {}, {}),
-    "Year as a straight line": ("all", {"year": "linear"}, {}),
     "Year penalised too": ("all", {}, {"free_year": False}),
     "0/1 columns standardised": ("all", {"scale_all": True}, {}),
 }
@@ -93,7 +92,7 @@ def main():
         ax.set_xticks(ticks, [f"{v:g}" for v in ticks])
         ax.minorticks_off()
         ax.set_xlim(min(lo / 1.15, ticks[0]), max(hi * 1.15, ticks[-1]))
-        ax.set_yticks(pos, [f"{n} ({len(data[n])})" for n in names], fontsize=7)
+        ax.set_yticks(pos, [f"{n} ({len(data[n]):,})" for n in names], fontsize=7)
         ax.set_title("Age 50+ (vs 18–24)" if effect == "50+" else effect)
         ax.grid(axis="x")
     fig.supxlabel("Odds ratio for a fatal outcome, 95% bootstrap interval (log scale). Shaded: main analysis.", fontsize=9)

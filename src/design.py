@@ -1,13 +1,12 @@
 """Turn the cleaned columns into a model matrix.
 
-Everything that learns from data (means, scales, spline knots, rare species) sits in one
+Everything that learns from data (means, scales, rare species) sits in one
 scikit-learn transformer, so it is refitted inside every fold and bootstrap sample.
 """
 
 import numpy as np
 import pandas as pd
 from sklearn.base import BaseEstimator, TransformerMixin
-from sklearn.preprocessing import SplineTransformer
 
 from src.data_handling import binary_features, categorical_features
 
@@ -29,10 +28,9 @@ assert set(LEVELS) == set(categorical_features)
 
 
 class SharkDesign(BaseEstimator, TransformerMixin):
-    """Build the model matrix.
+    """Build the model matrix. Year enters as a straight line on the log-odds scale.
 
     shark      : add species and shark size (the "full" model)
-    year       : "spline" (cubic, 5 quantile knots), "linear", or None
     only_year  : keep nothing but year (a reference model)
     reference  : drop the first level of each factor (needed without a penalty)
     scale_all  : also standardise the 0/1 columns
@@ -40,10 +38,9 @@ class SharkDesign(BaseEstimator, TransformerMixin):
     min_species: species with fewer training rows than this are pooled into one column
     """
 
-    def __init__(self, shark=False, year="spline", only_year=False, reference=False,
+    def __init__(self, shark=False, only_year=False, reference=False,
                  scale_all=False, interactions=False, min_species=20):
         self.shark = shark
-        self.year = year
         self.only_year = only_year
         self.reference = reference
         self.scale_all = scale_all
@@ -51,16 +48,11 @@ class SharkDesign(BaseEstimator, TransformerMixin):
         self.min_species = min_species
 
     def fit(self, X, y=None):
-        if self.year == "spline":
-            self.spline_ = SplineTransformer(n_knots=5, degree=3, knots="quantile",
-                                             include_bias=False)
-            self.spline_.fit(X[["year"]].to_numpy(float))
-        self.numeric_ = [] if self.only_year else ["season_sin", "season_cos"]
+        self.numeric_ = ["year"] if self.only_year else ["year", "season_sin", "season_cos"]
         if self.shark and not self.only_year:
             self.numeric_ = self.numeric_ + ["log_shark_size"]
-        cols = self.numeric_ + (["year"] if self.year == "linear" else [])
-        self.mean_ = X[cols].mean()
-        self.sd_ = X[cols].std(ddof=0).replace(0, 1.0)
+        self.mean_ = X[self.numeric_].mean()
+        self.sd_ = X[self.numeric_].std(ddof=0).replace(0, 1.0)
         self.rare_ = [c for c in SPECIES if X[c].sum() < self.min_species]
         Z = self._encode(X)
         if self.interactions:
@@ -83,9 +75,6 @@ class SharkDesign(BaseEstimator, TransformerMixin):
 
     def _encode(self, X):
         parts = {}
-        if self.year == "spline":
-            B = self.spline_.transform(X[["year"]].to_numpy(float))
-            parts.update({f"year_s{k + 1}": B[:, k] for k in range(B.shape[1])})
         # Mean imputation followed by standardising puts a missing value at exactly 0
         for c in self.mean_.index:
             parts[c] = ((X[c] - self.mean_[c]) / self.sd_[c]).fillna(0).to_numpy()

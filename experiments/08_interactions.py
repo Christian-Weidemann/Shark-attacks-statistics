@@ -28,7 +28,7 @@ def boosted(df, y, fold, allowed):
     eta = np.empty(len(y))
     for k in range(K):
         train = fold != k
-        d = SharkDesign(year="linear").fit(df[train])
+        d = SharkDesign().fit(df[train])
         rule = allowed
         if isinstance(allowed, tuple):
             pair = {i for i, c in enumerate(d.columns_) if c.startswith(allowed)}
@@ -112,7 +112,7 @@ def main():
         ax.errorbar(s.index, 100 * r, yerr=100 * np.array([r - lo, hi - r]).clip(0), fmt="o", color="black", ms=3.5, lw=0.9, label="Observed, 95% interval")
         ax.plot(s.index, 100 * s["additive"], "--", color=ORANGE, lw=1.6, label="Ridge, additive")
         ax.plot(s.index, 100 * s["pairs"], "-", color=BLUE, lw=1.6, label="Ridge, all pairs")
-        ax.set_title(f"{realm.replace('Northern', 'N')} ({rows.sum()})", fontsize=8)
+        ax.set_title(f"{realm.replace('Northern', 'N')} ({rows.sum():,})", fontsize=8)
         ax.grid(axis="y")
     for ax in axes[:, 0]:
         ax.set_ylabel("Fatal attacks (%)")

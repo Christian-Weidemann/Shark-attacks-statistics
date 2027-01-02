@@ -1,5 +1,6 @@
-"""One look for every figure. Widths are inches; 6.3 is the text width of an A4 report."""
+"""One look for every figure, with European numbers (1.234,5). Widths are inches; 6.3 is the text width of an A4 report."""
 
+import re
 from pathlib import Path
 
 import matplotlib
@@ -7,6 +8,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.text import Text
+from matplotlib.ticker import Formatter
 
 ROOT = Path(__file__).resolve().parent.parent
 FIGURES = ROOT / "results" / "figures"
@@ -24,6 +26,38 @@ def set_style():
         "axes.grid": False, "grid.color": "#e6e6e6", "grid.linewidth": 0.6, "axes.axisbelow": True,
         "figure.constrained_layout.use": True, "savefig.dpi": 300, "savefig.bbox": "tight",
     })
+
+
+def european(text):
+    """Write 1,234.5 as 1.234,5. Years and other plain whole numbers stay the same."""
+    return re.sub(r"\d{1,3}(?:,\d{3})+(?:\.\d+)?(?!\d)|\d+\.\d+", lambda m: m[0].translate(str.maketrans(",.", ".,")), text)
+
+
+class EuropeanTicks(Formatter):
+    """Tick labels of another formatter, in European notation."""
+
+    def __init__(self, inner):
+        self.inner = inner
+
+    def __call__(self, x, pos=None):
+        return european(self.inner(x, pos))
+
+    def format_ticks(self, values):
+        return [european(label) for label in self.inner.format_ticks(values)]
+
+    def get_offset(self):
+        return european(self.inner.get_offset())
+
+
+def use_european_numbers(fig):
+    """Convert every number in a finished figure. Scripts write 1,234.5; only the figure changes, not the CSV tables."""
+    for ax in fig.axes:
+        for axis in (ax.xaxis, ax.yaxis):
+            for get, put in ((axis.get_major_formatter, axis.set_major_formatter), (axis.get_minor_formatter, axis.set_minor_formatter)):
+                if not isinstance(get(), EuropeanTicks):
+                    put(EuropeanTicks(get()))
+    for t in fig.findobj(Text):
+        t.set_text(european(t.get_text()))
 
 
 def place_labels(fig, ax, texts, points, dodge=6):
@@ -62,6 +96,7 @@ def place_labels(fig, ax, texts, points, dodge=6):
 
 def save(fig, name):
     FIGURES.mkdir(parents=True, exist_ok=True)
+    use_european_numbers(fig)
     fig.savefig(FIGURES / f"{name}.png")
     plt.close(fig)
     print(f"  figure: results/figures/{name}.png")

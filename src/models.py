@@ -31,7 +31,7 @@ class PenalisedLogistic:
     """Design + logistic model. ``lam=None`` means: choose the penalty by k-fold CV deviance.
 
     alpha: 0 = ridge, 1 = lasso, between = elastic net. ``lam=0`` gives maximum likelihood.
-    free_year: leave the year columns unpenalised (see docs/design_choices.md).
+    free_year: leave year unpenalised (see docs/design_choices.md).
     """
 
     def __init__(self, design=None, alpha=0.0, lam=None, lambdas=LAMBDAS, folds=5, seed=0, free_year=True):

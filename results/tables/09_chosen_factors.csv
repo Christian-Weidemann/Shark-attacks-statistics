@@ -1,0 +1,8 @@
+,AIC,BIC = two-part MDL,NML (approx.),Cross-validation,bic_probability
+Year,True,True,True,True,1
+Marine realm,True,True,True,True,1
+Activity,True,True,True,True,1
+Age,True,False,False,True,6.723e-05
+Season,True,False,False,True,0.01884
+Sex,True,False,False,True,0.007578
+Time of day,False,False,False,False,1.067e-07

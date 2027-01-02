@@ -1,0 +1,5 @@
+only_factor,coefficients,nml_exact,nml_approx,bic_penalty
+Marine realm,11,33.36,32.92,46.72
+Age,7,23.84,23.67,29.73
+Sex,3,10.61,10.54,12.74
+Time of day,6,20.32,20.15,25.48

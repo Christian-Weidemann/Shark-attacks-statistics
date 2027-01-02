@@ -1,7 +1,7 @@
 """The odds ratios and example cases that the report compares.
 
 Each effect is the difference in log-odds between two made-up attacks that differ in one
-thing. This works the same for every model (spline or line, scaled or not, any penalty).
+thing. This works the same for every model (scaled or not, any penalty).
 """
 
 import numpy as np

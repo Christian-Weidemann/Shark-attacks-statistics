@@ -119,3 +119,56 @@ def test_deviance_is_minus_two_loglik():
     y, eta = np.array([1.0, 0.0]), np.array([0.3, -2.0])
     p = 1 / (1 + np.exp(-eta))
     assert deviance(y, eta) == pytest.approx(-2 * np.sum(y * np.log(p) + (1 - y) * np.log(1 - p)))
+
+
+# ---------- Multiple testing and model selection ----------
+def test_bonferroni_and_holm_match_statsmodels():
+    from statsmodels.stats.multitest import multipletests
+    p = np.random.default_rng(0).uniform(size=40) ** 4
+    for ours, name in ((inf.bonferroni, "bonferroni"), (inf.holm, "holm")):
+        assert np.allclose(ours(p), multipletests(p, method=name)[1])
+
+
+def test_two_group_model_finds_the_share_without_a_difference():
+    rng = np.random.default_rng(1)
+    z = np.r_[rng.normal(0, 1, 1400), rng.normal(3, 1.5, 600)]
+    fdr, pi0, mu, sd = inf.two_group_fdr(z)
+    assert abs(pi0 - 0.7) < 0.05 and abs(mu - 3) < 0.3 and abs(sd - 1.5) < 0.2
+    assert np.allclose(fdr, inf.local_fdr(z, pi0, mu, sd), atol=1e-3)
+
+
+def test_z_value_matches_the_binomial():
+    from scipy import stats
+    z = inf.poisson_binomial_z(3, np.full(20, 0.3))
+    assert np.isclose(stats.norm.cdf(z), stats.binom.cdf(2, 20, 0.3) + stats.binom.pmf(3, 20, 0.3) / 2)
+
+
+def test_nml_complexity_by_enumeration():
+    from itertools import product
+    from src.model_selection import log_bernoulli_complexity
+    n = 8
+    total = sum((sum(s) / n) ** sum(s) * (1 - sum(s) / n) ** (n - sum(s)) for s in product((0, 1), repeat=n))
+    assert np.isclose(log_bernoulli_complexity(n), np.log(total))
+
+
+def test_information_integral_has_the_known_value_for_groups():
+    from src.model_selection import log_information_integral
+    sizes = [1000, 300, 50]                       # integral = product of pi * sqrt(n_j)
+    g = np.repeat([0, 1, 2], sizes)
+    estimate = log_information_integral(np.column_stack([g == 1, g == 2]).astype(float), particles=1000)
+    assert abs(estimate - np.sum(np.log(np.pi * np.sqrt(sizes)))) < 0.25
+
+
+def test_figures_use_european_numbers():
+    import matplotlib.pyplot as plt
+    from src.plotting import european, use_european_numbers
+    assert european("1,234.5 of 4,889 (0.25) in 1950, 1.5–3 m") == "1.234,5 of 4.889 (0,25) in 1950, 1,5–3 m"
+    fig, ax = plt.subplots()
+    ax.plot([0, 1], [0, 2000])
+    ax.yaxis.set_major_formatter("{x:,.0f}")
+    use_european_numbers(fig)
+    use_european_numbers(fig)                     # a second call must not change anything
+    fig.canvas.draw()
+    assert "0,2" in [t.get_text() for t in ax.get_xticklabels()]
+    assert "2.000" in [t.get_text() for t in ax.get_yticklabels()]
+    plt.close(fig)
